@@ -3,1190 +3,923 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Heyak — Full-Stack Engineer &amp; Entrepreneur | Scuderia Portfolio</title>
+  <title>SnAI — Human-in-the-Loop AI Agent Platform</title>
+  <meta name="description" content="AI drafts, humans approve. The only AI agent platform where every action requires human sign-off before it ships.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- ==================== EXECUTIVE TELEMETRY TICKER ==================== -->
-  <aside class="luxury-ticker-strip">
-    <div class="ticker-inner">
-      <div class="ticker-left">
-        <span class="ticker-status-indicator"></span>
-        <span class="ticker-label">SCUDERIA TELEMETRY</span>
-        <span class="ticker-divider">/</span>
-        <span class="ticker-circuit">PUNE &amp; DELHI CORRIDOR</span>
-      </div>
-      <div class="ticker-center">
-        <span class="ticker-item"><span class="ticker-dim">TRACK COND.</span> OPTIMAL</span>
-        <span class="ticker-item"><span class="ticker-dim">SECTOR 1</span> <span class="mono-purple">24.182s</span></span>
-        <span class="ticker-item"><span class="ticker-dim">SECTOR 2</span> <span class="mono-green">28.004s</span></span>
-        <span class="ticker-item"><span class="ticker-dim">DRS ZONE</span> <span class="drs-active-pill">ACTIVE</span></span>
-      </div>
-      <div class="ticker-right">
-        <span class="ticker-coordinates">LAT. 18.5204° N &bull; 28.6139° N</span>
-      </div>
-    </div>
-  </aside>
+  <!-- ==================== TOP NAVIGATION ==================== -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="logo">
+        <span class="logo-mark">Sn</span><span class="logo-word">AI</span>
+      </a>
 
-  <!-- ==================== PRECISION ROLLING WHEEL NAVBAR ==================== -->
-  <header class="precision-nav-wrapper">
-    <div class="nav-container">
-      
-      <!-- Precision Machined Forged Wheel Component -->
-      <div class="forged-wheel-assembly" title="Precision Forged Center-Lock Rim">
-        <div class="wheel-tyre-rim">
-          <div class="tyre-sidewall">
-            <span class="sidewall-spec top">P ZERO</span>
-            <span class="sidewall-spec bottom">CORSA</span>
-            <div class="machined-alloy">
-              <div class="rim-spoke s-1"></div>
-              <div class="rim-spoke s-2"></div>
-              <div class="rim-spoke s-3"></div>
-              <div class="rim-spoke s-4"></div>
-              <div class="rim-spoke s-5"></div>
-              <div class="rim-spoke s-6"></div>
-              <div class="center-lock-nut"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Executive Minimalist Navigation Menu -->
-      <nav class="executive-nav">
-        <a href="#driver" class="nav-brand">
-          <span class="brand-monogram">HYK</span>
-          <span class="brand-sub">SCUDERIA 01</span>
-        </a>
-
-        <!-- Mobile Checkbox Toggle (Pure CSS) -->
-        <input type="checkbox" id="mobile-nav-toggle" class="mobile-toggle-input sr-only">
-        
-        <ul class="nav-links">
-          <li><a href="#driver" class="nav-item"><span class="nav-idx">01</span>DRIVER PROFILE</a></li>
-          <li><a href="#skills" class="nav-item"><span class="nav-idx">02</span>TIMING TOWER</a></li>
-          <li><a href="#projects" class="nav-item"><span class="nav-idx">03</span>ENGINEERING</a></li>
-          <li><a href="#about" class="nav-item"><span class="nav-idx">04</span>BIOGRAPHY</a></li>
-          <li><a href="#experience" class="nav-item"><span class="nav-idx">05</span>PALMARES</a></li>
-          <li><a href="#contact" class="nav-item nav-item-cta">DISPATCH CONSOLE</a></li>
-        </ul>
-
-        <label for="mobile-nav-toggle" class="mobile-menu-trigger" aria-label="Toggle Navigation">
-          <span class="menu-line line-1"></span>
-          <span class="menu-line line-2"></span>
-        </label>
+      <input type="checkbox" id="mobile-nav-toggle" class="sr-only">
+      <nav class="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#use-cases">Use cases</a>
+        <a href="#security">Security</a>
+        <a href="#faq">FAQ</a>
+        <a href="#demo" class="nav-cta">Book a demo</a>
+        <a href="#" class="nav-login">Log in</a>
       </nav>
 
+      <label for="mobile-nav-toggle" class="mobile-menu-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </label>
     </div>
   </header>
 
-  <!-- ==================== SUBTLE LUXURY MOTORSPORT BACKDROP ==================== -->
-  <div class="motorsport-canvas-backdrop" aria-hidden="true">
-    <div class="radial-vignette"></div>
-    <div class="subtle-architectural-grid"></div>
-  </div>
-
   <main>
-    <!-- ==================== SECTION 1: DRIVER PROFILE (PRE-RACE GRID) ==================== -->
-    <section id="driver" class="section driver-section">
-      <!-- Scuderia Ferrari SF-24 Clean Architectural Silhouette -->
-      <div class="car-backdrop-silhouette ferrari-layer" aria-hidden="true">
-        <svg viewBox="0 0 1400 400" class="precision-car-vector">
-          <defs>
-            <linearGradient id="ferrariEditorial" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#C5001A" stop-opacity="0.85"/>
-              <stop offset="50%" stop-color="#9E0015" stop-opacity="0.7"/>
-              <stop offset="85%" stop-color="#141416" stop-opacity="0.9"/>
-              <stop offset="100%" stop-color="#08080A" stop-opacity="0.95"/>
-            </linearGradient>
-          </defs>
-          <!-- Aerodynamic Contour Lines -->
-          <path d="M 120 280 L 1350 280" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
-          <!-- Rear Wing & Fin -->
-          <path d="M 140 120 L 260 120 L 270 200 L 150 210 Z" fill="#111114" stroke="rgba(197, 0, 26, 0.4)" stroke-width="1.5"/>
-          <path d="M 170 100 L 290 100 L 280 125 L 160 125 Z" fill="#C5001A"/>
-          <!-- Monocoque and chassis -->
-          <path d="M 260 200 C 350 195, 460 165, 590 175 C 720 185, 820 145, 910 195 L 1180 230 C 1270 242, 1340 252, 1370 260 L 1380 280 L 1120 278 C 1020 278, 920 274, 850 270 L 630 272 L 380 275 L 240 275 Z" fill="url(#ferrariEditorial)"/>
-          <!-- Halo & Cockpit Aperture -->
-          <path d="M 640 160 C 690 115, 780 115, 830 170 Z" fill="#0A0A0C" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
-          <path d="M 700 130 C 740 115, 790 115, 820 150" stroke="#C5001A" stroke-width="4" fill="none"/>
-          <!-- Wheels & Brake Calipers -->
-          <circle cx="340" cy="275" r="85" fill="#0D0D10" stroke="#222228" stroke-width="4"/>
-          <circle cx="340" cy="275" r="54" fill="#08080A" stroke="#C5001A" stroke-width="2"/>
-          <circle cx="340" cy="275" r="16" fill="#C5001A"/>
-          <circle cx="1120" cy="275" r="85" fill="#0D0D10" stroke="#222228" stroke-width="4"/>
-          <circle cx="1120" cy="275" r="54" fill="#08080A" stroke="#C5001A" stroke-width="2"/>
-          <circle cx="1120" cy="275" r="16" fill="#C5001A"/>
-        </svg>
-      </div>
 
-      <div class="luxury-container">
-        <!-- Precision Start Sequence Gantry -->
-        <div class="start-gantry-wrapper">
-          <div class="gantry-bezel">
-            <div class="gantry-light-pod">
-              <span class="micro-lamp lamp-1"></span>
-              <span class="micro-lamp lamp-2"></span>
-              <span class="micro-lamp lamp-3"></span>
-              <span class="micro-lamp lamp-4"></span>
-              <span class="micro-lamp lamp-5"></span>
-            </div>
-            <div class="gantry-telemetry-text">LIGHTS OUT SEQUENCE // READY FOR LAUNCH</div>
-          </div>
+    <!-- ==================== SECTION 1: HERO ==================== -->
+    <section class="section hero-section" id="hero">
+      <div class="container">
+
+        <!-- Announcement pill -->
+        <div class="announcement-pill">
+          <span class="pill-dot"></span>
+          <span>Now in private beta &mdash; 40 teams onboarded</span>
+          <span class="pill-arrow">→</span>
         </div>
 
-        <!-- Official Driver Monograph Card -->
-        <article class="driver-monograph-card">
-          <div class="card-pinstripe"></div>
-
-          <!-- Top Meta Bar -->
-          <div class="monograph-meta-bar">
-            <div class="meta-tag-group">
-              <span class="scuderia-badge">SCUDERIA CLASS</span>
-              <span class="meta-sep">&bull;</span>
-              <span class="meta-season">OFFICIAL DRIVER DOSSIER 2026</span>
-            </div>
-            <div class="meta-pole-badge">POLE POSITION &bull; P1</div>
-          </div>
-
-          <!-- Main Grid -->
-          <div class="monograph-grid">
-            
-            <!-- Left: Large Number & Flag -->
-            <div class="driver-emblem-cell">
-              <div class="racing-number-wrap">
-                <span class="driver-huge-num">01</span>
-                <span class="driver-num-sub">GRID POSITION</span>
-              </div>
-              <div class="nationality-tag">
-                <span class="flag-symbol">IND</span>
-                <span class="flag-name">INDIA</span>
-              </div>
-            </div>
-
-            <!-- Center: Editorial Title, Bio & Architecture -->
-            <div class="driver-editorial-cell">
-              <div class="circuit-base-tag">
-                <span class="base-dot"></span>
-                BASED IN: <strong>PUNE &bull; DELHI, INDIA</strong>
-              </div>
-
-              <h1 class="driver-headline">
-                <span class="headline-light">HEYAK</span>
-                <span class="headline-bold">FULL-STACK ENGINEER</span>
-              </h1>
-
-              <div class="driver-specialty-line">
-                <span class="specialty-accent"></span>
-                <span class="specialty-title">ASPIRING ENTREPRENEUR &bull; DISTRIBUTED SYSTEMS ARCHITECT</span>
-              </div>
-
-              <p class="driver-narrative">
-                Engineering high-throughput, latency-optimized digital architectures with the precision of Formula 1 aerodynamics. 
-                Bridging rigorous computational foundations (Data Structures &amp; Algorithms) with high-availability cloud platforms 
-                across modern MERN and PERN ecosystems. Driven by relentless execution and building the next generation of scalable tech ventures.
-              </p>
-
-              <!-- Luxury Telemetry Spec Readout -->
-              <div class="precision-telemetry-cluster">
-                <div class="spec-node">
-                  <span class="spec-label">DEPLOY VELOCITY</span>
-                  <span class="spec-val mono-purple">1.82s <span class="spec-unit">PURPLE S1</span></span>
-                  <div class="spec-gauge"><span class="gauge-fill" style="width: 95%;"></span></div>
-                </div>
-                <div class="spec-node">
-                  <span class="spec-label">CORE POWERTRAIN</span>
-                  <span class="spec-val">8-SPEED <span class="spec-unit">MERN &bull; PERN</span></span>
-                  <div class="spec-gauge"><span class="gauge-fill" style="width: 92%;"></span></div>
-                </div>
-                <div class="spec-node">
-                  <span class="spec-label">ALGORITHMIC RPM</span>
-                  <span class="spec-val">15,000 <span class="spec-unit">VCS &bull; DSA</span></span>
-                  <div class="spec-gauge"><span class="gauge-fill" style="width: 98%;"></span></div>
-                </div>
-                <div class="spec-node">
-                  <span class="spec-label">UPTIME INDEX</span>
-                  <span class="spec-val mono-green">99.98% <span class="spec-unit">ENTERPRISE</span></span>
-                  <div class="spec-gauge"><span class="gauge-fill" style="width: 100%;"></span></div>
-                </div>
-              </div>
-
-              <!-- Action Triggers -->
-              <div class="driver-cta-group">
-                <a href="#skills" class="luxury-btn luxury-btn-solid">
-                  <span>INSPECT LIVE TIMING</span>
-                  <span class="btn-arrow">&rarr;</span>
-                </a>
-                <a href="#contact" class="luxury-btn luxury-btn-outline">
-                  <span>CONTACT PITWALL</span>
-                  <span class="btn-arrow">&nearr;</span>
-                </a>
-              </div>
-            </div>
-
-            <!-- Right: Paddock Dossier & Circuit Layout -->
-            <div class="driver-paddock-cell">
-              <div class="paddock-dossier-box">
-                <span class="paddock-label">CIRCUIT HEADQUARTERS</span>
-                <span class="paddock-val">PUNE &bull; DELHI</span>
-                <span class="paddock-status">ACTIVE RACING LICENCE</span>
-              </div>
-
-              <div class="circuit-schematic-card">
-                <div class="schematic-header">
-                  <span>CIRCUIT DOSSIER</span>
-                  <span class="drs-active-chip">DRS SECTOR 1</span>
-                </div>
-                <!-- Clean Minimalist Circuit Vector -->
-                <svg viewBox="0 0 220 120" class="schematic-track-svg">
-                  <path d="M 35 90 L 165 90 C 190 90, 195 60, 175 40 C 155 20, 125 20, 105 45 L 85 45 C 65 45, 55 15, 30 25 C 10 35, 15 90, 35 90 Z" 
-                        fill="none" stroke="#222228" stroke-width="8" stroke-linecap="round"/>
-                  <path d="M 35 90 L 165 90 C 190 90, 195 60, 175 40 C 155 20, 125 20, 105 45 L 85 45 C 65 45, 55 15, 30 25 C 10 35, 15 90, 35 90 Z" 
-                        fill="none" stroke="#C5001A" stroke-width="2" stroke-dasharray="6 4" class="track-flow-line"/>
-                </svg>
-                <div class="schematic-footer">
-                  <span>FASTEST LAP RECORD</span>
-                  <strong class="mono-purple">01:14.280</strong>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ==================== SECTION 2: SKILLS LEADERBOARD (TIMING TOWER) ==================== -->
-    <section id="skills" class="section timing-section">
-      <!-- Mercedes-AMG W15 Architectural Layer -->
-      <div class="car-backdrop-silhouette mercedes-layer" aria-hidden="true">
-        <svg viewBox="0 0 1400 400" class="precision-car-vector">
-          <defs>
-            <linearGradient id="mercEditorial" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#00A19B" stop-opacity="0.8"/>
-              <stop offset="60%" stop-color="#C5C5C8" stop-opacity="0.6"/>
-              <stop offset="100%" stop-color="#0A0A0C" stop-opacity="0.95"/>
-            </linearGradient>
-          </defs>
-          <path d="M 100 280 L 1350 280" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
-          <path d="M 220 200 C 350 190, 480 155, 620 170 C 760 185, 860 145, 950 195 L 1220 230 C 1310 242, 1370 252, 1390 260 L 1390 280 L 1150 278 Z" fill="url(#mercEditorial)"/>
-          <circle cx="360" cy="275" r="80" fill="#0C0C0E" stroke="#00A19B" stroke-width="2"/>
-          <circle cx="1160" cy="275" r="80" fill="#0C0C0E" stroke="#00A19B" stroke-width="2"/>
-        </svg>
-      </div>
-
-      <div class="luxury-container">
-        <!-- Section Header -->
-        <div class="editorial-header">
-          <div class="header-pre-tag">
-            <span class="tag-accent-line"></span>
-            <span>OFFICIAL LIVE TIMING &bull; SECTOR BENCHMARKS</span>
-          </div>
-          <h2 class="editorial-heading">TECHNICAL ARSENAL &amp; OVERTAKES</h2>
-          <p class="editorial-description">
-            Monitored telemetry across core engineering competencies. Watch capabilities execute strategic overtakes 
-            on the main straight with DRS enabled.
-          </p>
-        </div>
-
-        <!-- Professional F1 Timing Tower Table -->
-        <div class="timing-tower-console">
-          <div class="console-head">
-            <div class="head-title">
-              <span class="live-dot"></span>
-              <span>LIVE CLASSIFICATION // LAP 44 / 53</span>
-            </div>
-            <div class="head-legend">
-              <span class="legend-badge"><span class="legend-color purple"></span> FASTEST LAP</span>
-              <span class="legend-badge"><span class="legend-color green"></span> PERSONAL BEST</span>
-              <span class="legend-badge"><span class="legend-color gold"></span> LEADER</span>
-            </div>
-          </div>
-
-          <div class="timing-table">
-            <!-- Table Header -->
-            <div class="t-row t-head">
-              <div class="cell-pos">POS</div>
-              <div class="cell-delta">GAIN</div>
-              <div class="cell-team">CONSTRUCTOR / STACK</div>
-              <div class="cell-tech">CORE SPECIFICATION &amp; FRAMEWORKS</div>
-              <div class="cell-s1">S1 TIME</div>
-              <div class="cell-s2">S2 TIME</div>
-              <div class="cell-s3">S3 TIME</div>
-              <div class="cell-gap">INTERVAL</div>
-              <div class="cell-status">DRS STATE</div>
-            </div>
-
-            <!-- ROW 1: MERN STACK (Ferrari Rosso Corsa) -->
-            <div class="t-row row-active row-ferrari overtake-animation-1">
-              <div class="cell-pos"><span class="rank rank-p1">P1</span></div>
-              <div class="cell-delta"><span class="gain-up">&plus;1</span></div>
-              <div class="cell-team">
-                <span class="livery-bar ferrari-bar"></span>
-                <div class="team-info">
-                  <strong class="team-title">MERN STACK</strong>
-                  <span class="team-sub">SCUDERIA FULL-STACK</span>
-                </div>
-              </div>
-              <div class="cell-tech">
-                <span class="clean-chip">MongoDB</span>
-                <span class="clean-chip">Express.js</span>
-                <span class="clean-chip">React.js</span>
-                <span class="clean-chip">Node.js</span>
-                <span class="clean-chip chip-accent">REST &amp; WebSockets</span>
-              </div>
-              <div class="cell-s1"><span class="mono-purple">24.120s</span></div>
-              <div class="cell-s2"><span class="mono-green">28.050s</span></div>
-              <div class="cell-s3"><span class="mono-purple">19.880s</span></div>
-              <div class="cell-gap"><span class="gap-leader">LEADER</span></div>
-              <div class="cell-status"><span class="drs-indicator drs-on">ENGAGED</span></div>
-            </div>
-
-            <!-- ROW 2: PERN STACK (Mercedes-AMG Petronas) -->
-            <div class="t-row row-active row-mercedes overtake-animation-2">
-              <div class="cell-pos"><span class="rank rank-p2">P2</span></div>
-              <div class="cell-delta"><span class="gain-up">&plus;2</span></div>
-              <div class="cell-team">
-                <span class="livery-bar mercedes-bar"></span>
-                <div class="team-info">
-                  <strong class="team-title">PERN STACK</strong>
-                  <span class="team-sub">PETRONAS SQL ENGINE</span>
-                </div>
-              </div>
-              <div class="cell-tech">
-                <span class="clean-chip">PostgreSQL</span>
-                <span class="clean-chip">Express.js</span>
-                <span class="clean-chip">React.js</span>
-                <span class="clean-chip">Node.js</span>
-                <span class="clean-chip chip-accent">Prisma ORM &amp; ACID</span>
-              </div>
-              <div class="cell-s1"><span class="mono-green">24.200s</span></div>
-              <div class="cell-s2"><span class="mono-purple">28.010s</span></div>
-              <div class="cell-s3"><span class="mono-green">19.950s</span></div>
-              <div class="cell-gap"><span>&plus;0.142s</span></div>
-              <div class="cell-status"><span class="drs-indicator drs-on">ENGAGED</span></div>
-            </div>
-
-            <!-- ROW 3: DSA & ALGORITHMIC ARCHITECTURE (Red Bull Racing) -->
-            <div class="t-row row-active row-redbull">
-              <div class="cell-pos"><span class="rank rank-p3">P3</span></div>
-              <div class="cell-delta"><span class="gain-up">&plus;1</span></div>
-              <div class="cell-team">
-                <span class="livery-bar redbull-bar"></span>
-                <div class="team-info">
-                  <strong class="team-title">DSA &amp; PROBLEM SOLVING</strong>
-                  <span class="team-sub">RED BULL POWERTRAIN</span>
-                </div>
-              </div>
-              <div class="cell-tech">
-                <span class="clean-chip">Complexity O(log N)</span>
-                <span class="clean-chip">Graph Algorithms</span>
-                <span class="clean-chip">Dynamic Programming</span>
-                <span class="clean-chip">C++ &amp; Java</span>
-                <span class="clean-chip chip-accent">Asymptotic Analysis</span>
-              </div>
-              <div class="cell-s1"><span class="mono-purple">24.080s</span></div>
-              <div class="cell-s2"><span class="mono-green">28.120s</span></div>
-              <div class="cell-s3"><span class="mono-green">20.020s</span></div>
-              <div class="cell-gap"><span>&plus;0.388s</span></div>
-              <div class="cell-status"><span class="drs-indicator drs-on">ENGAGED</span></div>
-            </div>
-
-            <!-- ROW 4: VCS & DEVOPS INFRASTRUCTURE (McLaren Papaya) -->
-            <div class="t-row row-active row-mclaren">
-              <div class="cell-pos"><span class="rank rank-mid">P4</span></div>
-              <div class="cell-delta"><span class="gain-up">&plus;3</span></div>
-              <div class="cell-team">
-                <span class="livery-bar mclaren-bar"></span>
-                <div class="team-info">
-                  <strong class="team-title">VCS &amp; DEVOPS</strong>
-                  <span class="team-sub">MCLAREN PITCREW</span>
-                </div>
-              </div>
-              <div class="cell-tech">
-                <span class="clean-chip">Git Architecture</span>
-                <span class="clean-chip">GitHub Actions</span>
-                <span class="clean-chip">Docker</span>
-                <span class="clean-chip">CI/CD Pipelines</span>
-                <span class="clean-chip chip-accent">Trunk Branching</span>
-              </div>
-              <div class="cell-s1"><span class="mono-green">24.310s</span></div>
-              <div class="cell-s2"><span class="mono-green">28.250s</span></div>
-              <div class="cell-s3"><span class="mono-purple">19.920s</span></div>
-              <div class="cell-gap"><span>&plus;0.690s</span></div>
-              <div class="cell-status"><span class="drs-indicator drs-ready">ARMED</span></div>
-            </div>
-
-            <!-- ROW 5: SYSTEM DESIGN & CLOUD (Aston Martin) -->
-            <div class="t-row row-active row-aston">
-              <div class="cell-pos"><span class="rank rank-mid">P5</span></div>
-              <div class="cell-delta"><span class="gain-same">&minus;</span></div>
-              <div class="cell-team">
-                <span class="livery-bar aston-bar"></span>
-                <div class="team-info">
-                  <strong class="team-title">SYSTEM DESIGN &amp; AWS</strong>
-                  <span class="team-sub">ASTON MARTIN CLOUD</span>
-                </div>
-              </div>
-              <div class="cell-tech">
-                <span class="clean-chip">Microservices</span>
-                <span class="clean-chip">Redis Caching</span>
-                <span class="clean-chip">Kafka Pipelines</span>
-                <span class="clean-chip">AWS S3 &amp; EC2</span>
-                <span class="clean-chip chip-accent">High-Throughput</span>
-              </div>
-              <div class="cell-s1"><span>24.450s</span></div>
-              <div class="cell-s2"><span class="mono-green">28.300s</span></div>
-              <div class="cell-s3"><span>20.150s</span></div>
-              <div class="cell-gap"><span>&plus;1.120s</span></div>
-              <div class="cell-status"><span class="drs-indicator drs-standby">STANDBY</span></div>
-            </div>
-
-            <!-- RETIRED ROW: Slow Legacy Systems -->
-            <div class="t-row row-retired">
-              <div class="cell-pos"><span class="rank rank-dnf">OUT</span></div>
-              <div class="cell-delta"><span class="gain-dnf">DNF</span></div>
-              <div class="cell-team">
-                <span class="livery-bar retired-bar"></span>
-                <div class="team-info">
-                  <strong class="team-title">UNINDEXED QUERIES &amp; BUGS</strong>
-                  <span class="team-sub">OVERTAKEN &amp; RETIRED</span>
-                </div>
-              </div>
-              <div class="cell-tech">
-                <span class="clean-chip chip-strikethrough">Memory Leaks</span>
-                <span class="clean-chip chip-strikethrough">Monolithic Bloat</span>
-                <span class="clean-chip chip-strikethrough">Blocking I/O</span>
-                <span class="clean-chip chip-danger">ENGINE DECOMMISSIONED</span>
-              </div>
-              <div class="cell-s1"><span class="mono-dnf">DNF</span></div>
-              <div class="cell-s2"><span class="mono-dnf">DNF</span></div>
-              <div class="cell-s3"><span class="mono-dnf">DNF</span></div>
-              <div class="cell-gap"><span class="mono-dnf">OVERTAKEN</span></div>
-              <div class="cell-status"><span class="drs-indicator drs-off">RETIRED</span></div>
-            </div>
-          </div>
-
-          <div class="console-foot">
-            <span class="foot-readout">SPEED TRAP BENCHMARK: 348.6 KM/H &bull; DRS DETECTED AT MAIN STRAIGHT</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SECTION 3: PROJECTS (CONSTRUCTOR SCORECARDS) ==================== -->
-    <section id="projects" class="section projects-section">
-      <!-- Red Bull Racing RB20 Architectural Layer -->
-      <div class="car-backdrop-silhouette redbull-layer" aria-hidden="true">
-        <svg viewBox="0 0 1400 400" class="precision-car-vector">
-          <defs>
-            <linearGradient id="rbEditorial" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#061D33" stop-opacity="0.85"/>
-              <stop offset="60%" stop-color="#C5001A" stop-opacity="0.5"/>
-              <stop offset="100%" stop-color="#0A0A0C" stop-opacity="0.95"/>
-            </linearGradient>
-          </defs>
-          <path d="M 100 280 L 1350 280" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
-          <path d="M 240 200 C 370 190, 500 155, 640 170 C 780 185, 880 145, 970 195 L 1240 230 C 1330 242, 1380 252, 1400 260 L 1400 280 L 1170 278 Z" fill="url(#rbEditorial)"/>
-          <circle cx="380" cy="275" r="80" fill="#0C0C0E" stroke="#FFD700" stroke-width="2"/>
-          <circle cx="1180" cy="275" r="80" fill="#0C0C0E" stroke="#FFD700" stroke-width="2"/>
-        </svg>
-      </div>
-
-      <div class="luxury-container">
-        <!-- Section Header -->
-        <div class="editorial-header">
-          <div class="header-pre-tag">
-            <span class="tag-accent-line"></span>
-            <span>BESPOKE ENGINEERING &bull; PITWALL DOSSIER</span>
-          </div>
-          <h2 class="editorial-heading">CONSTRUCTOR EDITIONS &amp; SCORECARDS</h2>
-          <p class="editorial-description">
-            Production-grade systems engineered with automotive precision. Scorecards articulate 
-            telemetry metrics, latency profiles, and enterprise performance benchmarks.
-          </p>
-        </div>
-
-        <!-- Alternating Sliding Telemetry Scorecards -->
-        <div class="scorecards-stack">
-
-          <!-- PROJECT 01: SLIDE FROM LEFT (Scuderia Ferrari Livery) -->
-          <article class="telemetry-card slide-left ferrari-spec">
-            <div class="scorecard-telemetry-panel">
-              <div class="panel-meta-head">
-                <span class="spec-id">SPECIFICATION // 01</span>
-                <span class="spec-pill pill-red">DEPLOYED &bull; LIVE</span>
-              </div>
-              <div class="circular-telemetry-dial">
-                <div class="dial-inner">
-                  <span class="dial-stat">0.08<small>s</small></span>
-                  <span class="dial-lbl">API PITSTOP TIME</span>
-                </div>
-              </div>
-              <div class="telemetry-metric-rows">
-                <div class="metric-pair">
-                  <span>THROUGHPUT</span>
-                  <strong>12,400 Req/sec</strong>
-                </div>
-                <div class="metric-pair">
-                  <span>DATABASE ENGINE</span>
-                  <strong>PostgreSQL (ACID)</strong>
-                </div>
-                <div class="metric-pair">
-                  <span>LAP RECORD</span>
-                  <strong class="mono-purple">1:14.280 &bull; S1</strong>
-                </div>
-              </div>
-              <div class="panel-foot-bar">
-                <span>CONSTRUCTOR POINTS</span>
-                <strong>&plus;25 PTS &bull; P1</strong>
-              </div>
-            </div>
-
-            <div class="scorecard-narrative-panel">
-              <div class="project-eyebrow">HIGH-VELOCITY FINANCIAL ENGINE</div>
-              <h3 class="project-title">ApexTrade // Sub-Millisecond Order Matching Architecture</h3>
-              <p class="project-brief">
-                Engineered an ultra-low latency transaction and portfolio analytics engine leveraging the <strong>PERN Stack</strong> 
-                (PostgreSQL, Express, React, Node.js). Built with custom connection pooling, Redis caching tiers, and WebSockets 
-                delivering sub-50ms streaming updates that mirror Formula 1 telemetry feeds.
-              </p>
-              
-              <ul class="clean-spec-list">
-                <li><span class="bullet-accent"></span><span><strong>Zero-Drag Database:</strong> Query execution time reduced by 78% via partial indexing and materialized caching.</span></li>
-                <li><span class="bullet-accent"></span><span><strong>Real-Time Telemetry:</strong> Streaming orderbook tickers with sub-50ms frame updates.</span></li>
-                <li><span class="bullet-accent"></span><span><strong>ACID Integrity:</strong> Atomic transaction pitcrew resolving high-concurrency race conditions.</span></li>
-              </ul>
-
-              <div class="chip-cluster">
-                <span class="clean-chip">PostgreSQL</span>
-                <span class="clean-chip">Express.js</span>
-                <span class="clean-chip">React.js</span>
-                <span class="clean-chip">Node.js</span>
-                <span class="clean-chip">Redis</span>
-                <span class="clean-chip">Docker</span>
-              </div>
-
-              <div class="project-cta-row">
-                <a href="#contact" class="luxury-btn luxury-btn-solid">
-                  <span>ENTER COCKPIT</span>
-                  <span class="btn-arrow">&rarr;</span>
-                </a>
-                <a href="#contact" class="luxury-btn luxury-btn-outline">
-                  <span>INSPECT SOURCE (VCS)</span>
-                  <span class="btn-arrow">&nearr;</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- PROJECT 02: SLIDE FROM RIGHT (Mercedes-AMG Petronas Livery) -->
-          <article class="telemetry-card slide-right mercedes-spec">
-            <div class="scorecard-narrative-panel">
-              <div class="project-eyebrow">DISTRIBUTED DEVELOPER COLLABORATION</div>
-              <h3 class="project-title">PetronasSync // Real-Time VCS Hub &amp; Code Review Paddock</h3>
-              <p class="project-brief">
-                A high-throughput collaborative development platform built on the <strong>MERN Stack</strong>. 
-                Features concurrent live editing, automated Git commit branching visualizers, and state-reconciliation 
-                algorithms modeled after real-time race engineering telemetry feeds.
-              </p>
-              
-              <ul class="clean-spec-list">
-                <li><span class="bullet-accent"></span><span><strong>Conflict-Free Sync:</strong> Operational Transformation algorithm delivering zero-conflict collaborative sessions.</span></li>
-                <li><span class="bullet-accent"></span><span><strong>Branch Radar:</strong> Interactive SVG visualizer displaying git tree state and pull request diffs.</span></li>
-                <li><span class="bullet-accent"></span><span><strong>Paddock Security:</strong> Stateless JWT authentication with enterprise role-based authorization.</span></li>
-              </ul>
-
-              <div class="chip-cluster">
-                <span class="clean-chip">MongoDB</span>
-                <span class="clean-chip">Express.js</span>
-                <span class="clean-chip">React</span>
-                <span class="clean-chip">Node.js</span>
-                <span class="clean-chip">Socket.io</span>
-                <span class="clean-chip">Git VCS</span>
-              </div>
-
-              <div class="project-cta-row">
-                <a href="#contact" class="luxury-btn luxury-btn-solid">
-                  <span>ENTER COCKPIT</span>
-                  <span class="btn-arrow">&rarr;</span>
-                </a>
-                <a href="#contact" class="luxury-btn luxury-btn-outline">
-                  <span>INSPECT SOURCE (VCS)</span>
-                  <span class="btn-arrow">&nearr;</span>
-                </a>
-              </div>
-            </div>
-
-            <div class="scorecard-telemetry-panel">
-              <div class="panel-meta-head">
-                <span class="spec-id">SPECIFICATION // 02</span>
-                <span class="spec-pill pill-teal">POLE POSITION ENGINE</span>
-              </div>
-              <div class="circular-telemetry-dial teal-dial">
-                <div class="dial-inner">
-                  <span class="dial-stat">99.9<small>%</small></span>
-                  <span class="dial-lbl">RELIABILITY INDEX</span>
-                </div>
-              </div>
-              <div class="telemetry-metric-rows">
-                <div class="metric-pair">
-                  <span>CONCURRENCY</span>
-                  <strong>5,000+ Active Users</strong>
-                </div>
-                <div class="metric-pair">
-                  <span>CHASSIS</span>
-                  <strong>MERN &bull; WebSockets</strong>
-                </div>
-                <div class="metric-pair">
-                  <span>STREAMING SPEED</span>
-                  <strong class="mono-green">335 KM/H &bull; S2</strong>
-                </div>
-              </div>
-              <div class="panel-foot-bar">
-                <span>CONSTRUCTOR POINTS</span>
-                <strong>&plus;18 PTS &bull; P2</strong>
-              </div>
-            </div>
-          </article>
-
-          <!-- PROJECT 03: SLIDE FROM LEFT (Red Bull Racing Livery) -->
-          <article class="telemetry-card slide-left redbull-spec">
-            <div class="scorecard-telemetry-panel">
-              <div class="panel-meta-head">
-                <span class="spec-id">SPECIFICATION // 03</span>
-                <span class="spec-pill pill-gold">DOMINANT LAP TIME</span>
-              </div>
-              <div class="circular-telemetry-dial gold-dial">
-                <div class="dial-inner">
-                  <span class="dial-stat">100<small>k</small></span>
-                  <span class="dial-lbl">OPERATIONS / SEC</span>
-                </div>
-              </div>
-              <div class="telemetry-metric-rows">
-                <div class="metric-pair">
-                  <span>SPATIAL COMPLEXITY</span>
-                  <strong>O(1) Memory Overhead</strong>
-                </div>
-                <div class="metric-pair">
-                  <span>ALGORITHM SUITE</span>
-                  <strong>Graphs, Trees &amp; DP</strong>
-                </div>
-                <div class="metric-pair">
-                  <span>SECTOR DOMINANCE</span>
-                  <strong class="mono-purple">PURPLE ACROSS ALL 3</strong>
-                </div>
-              </div>
-              <div class="panel-foot-bar">
-                <span>CONSTRUCTOR POINTS</span>
-                <strong>&plus;26 PTS &bull; P1 + FASTEST</strong>
-              </div>
-            </div>
-
-            <div class="scorecard-narrative-panel">
-              <div class="project-eyebrow">COMPUTATIONAL VISUALIZATION &amp; BENCHMARKING</div>
-              <h3 class="project-title">AeroSort // Algorithmic Telemetry &amp; Data Structure Arena</h3>
-              <p class="project-brief">
-                An interactive high-speed algorithmic visualizer simulating sorting, graph pathfinding (Dijkstra, A* Search), 
-                and tree balancing with real-time memory frame profiling. Designed to stress-test data structures under heavy 
-                loads analogous to automotive wind tunnel simulations.
-              </p>
-              
-              <ul class="clean-spec-list">
-                <li><span class="bullet-accent"></span><span><strong>Wind Tunnel Visuals:</strong> 60fps frame-synced memory rendering without dropped frames.</span></li>
-                <li><span class="bullet-accent"></span><span><strong>Asymptotic Profiling:</strong> Live graphing of Big-O temporal and spatial boundaries.</span></li>
-                <li><span class="bullet-accent"></span><span><strong>Stress Rig:</strong> Benchmark harness processing 100,000 randomized elements.</span></li>
-              </ul>
-
-              <div class="chip-cluster">
-                <span class="clean-chip">DSA Algorithms</span>
-                <span class="clean-chip">JavaScript ES6+</span>
-                <span class="clean-chip">HTML5 Canvas</span>
-                <span class="clean-chip">Complexity Analysis</span>
-                <span class="clean-chip">Git VCS</span>
-              </div>
-
-              <div class="project-cta-row">
-                <a href="#contact" class="luxury-btn luxury-btn-solid">
-                  <span>ENTER COCKPIT</span>
-                  <span class="btn-arrow">&rarr;</span>
-                </a>
-                <a href="#contact" class="luxury-btn luxury-btn-outline">
-                  <span>INSPECT SOURCE (VCS)</span>
-                  <span class="btn-arrow">&nearr;</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- PROJECT 04: SLIDE FROM RIGHT (McLaren Papaya Livery) -->
-          <article class="telemetry-card slide-right mclaren-spec">
-            <div class="scorecard-narrative-panel">
-              <div class="project-eyebrow">CLOUD DISPATCHER &amp; GATEWAY</div>
-              <h3 class="project-title">PapayaCloud // Distributed Microservices Paddock &amp; Gateway</h3>
-              <p class="project-brief">
-                An enterprise microservices gateway and dispatcher built for container orchestration and automated load distribution. 
-                Deploys automated health-checks and failover mechanisms that keep digital systems running reliably even during peak server loads.
-              </p>
-              
-              <ul class="clean-spec-list">
-                <li><span class="bullet-accent"></span><span><strong>Pitstop Routing:</strong> Edge proxy routing requests to closest regional nodes in under 20ms.</span></li>
-                <li><span class="bullet-accent"></span><span><strong>Telemetry Ingestion:</strong> Structured log streaming and Prometheus observability metrics.</span></li>
-                <li><span class="bullet-accent"></span><span><strong>Automated CI/CD Pitcrew:</strong> Automated container build, test, and ship cycles in under 3 minutes.</span></li>
-              </ul>
-
-              <div class="chip-cluster">
-                <span class="clean-chip">Node.js</span>
-                <span class="clean-chip">Docker</span>
-                <span class="clean-chip">PostgreSQL</span>
-                <span class="clean-chip">NGINX</span>
-                <span class="clean-chip">Git VCS</span>
-                <span class="clean-chip">AWS Cloud</span>
-              </div>
-
-              <div class="project-cta-row">
-                <a href="#contact" class="luxury-btn luxury-btn-solid">
-                  <span>ENTER COCKPIT</span>
-                  <span class="btn-arrow">&rarr;</span>
-                </a>
-                <a href="#contact" class="luxury-btn luxury-btn-outline">
-                  <span>INSPECT SOURCE (VCS)</span>
-                  <span class="btn-arrow">&nearr;</span>
-                </a>
-              </div>
-            </div>
-
-            <div class="scorecard-telemetry-panel">
-              <div class="panel-meta-head">
-                <span class="spec-id">SPECIFICATION // 04</span>
-                <span class="spec-pill pill-orange">HIGH DOWNTIME TOLERANCE</span>
-              </div>
-              <div class="circular-telemetry-dial orange-dial">
-                <div class="dial-inner">
-                  <span class="dial-stat">3<small>min</small></span>
-                  <span class="dial-lbl">FULL DEPLOY TIME</span>
-                </div>
-              </div>
-              <div class="telemetry-metric-rows">
-                <div class="metric-pair">
-                  <span>CONTAINER PODS</span>
-                  <strong>12 Docker Nodes</strong>
-                </div>
-                <div class="metric-pair">
-                  <span>FAILOVER DURATION</span>
-                  <strong>&lt; 50 Milliseconds</strong>
-                </div>
-                <div class="metric-pair">
-                  <span>STATUS</span>
-                  <strong class="mono-green">OPTIMAL HEALTH</strong>
-                </div>
-              </div>
-              <div class="panel-foot-bar">
-                <span>CONSTRUCTOR POINTS</span>
-                <strong>&plus;15 PTS &bull; P3</strong>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SECTION 4: BIOGRAPHY & ENTREPRENEURIAL DRIVE ==================== -->
-    <section id="about" class="section bio-section">
-      <!-- McLaren MCL38 Architectural Layer -->
-      <div class="car-backdrop-silhouette mclaren-layer" aria-hidden="true">
-        <svg viewBox="0 0 1400 400" class="precision-car-vector">
-          <defs>
-            <linearGradient id="mclEditorial" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#FF8000" stop-opacity="0.8"/>
-              <stop offset="60%" stop-color="#47C7FC" stop-opacity="0.4"/>
-              <stop offset="100%" stop-color="#0A0A0C" stop-opacity="0.95"/>
-            </linearGradient>
-          </defs>
-          <path d="M 100 280 L 1350 280" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
-          <path d="M 240 200 C 370 190, 500 155, 640 170 C 780 185, 880 145, 970 195 L 1240 230 C 1330 242, 1380 252, 1400 260 L 1400 280 L 1170 278 Z" fill="url(#mclEditorial)"/>
-          <circle cx="380" cy="275" r="80" fill="#0C0C0E" stroke="#FF8000" stroke-width="2"/>
-          <circle cx="1180" cy="275" r="80" fill="#0C0C0E" stroke="#FF8000" stroke-width="2"/>
-        </svg>
-      </div>
-
-      <div class="luxury-container">
-        <!-- Section Header -->
-        <div class="editorial-header">
-          <div class="header-pre-tag">
-            <span class="tag-accent-line"></span>
-            <span>BIOGRAPHICAL DOSSIER &bull; THE FOUNDER</span>
-          </div>
-          <h2 class="editorial-heading">MOTORSPORT DISCIPLINE &amp; ENTREPRENEURIAL VISION</h2>
-          <p class="editorial-description">
-            A high-RPM problem solver bridging the gap between rigorous software engineering 
-            and scalable commercial technology ventures.
-          </p>
-        </div>
-
-        <!-- Architectural Bento Grid -->
-        <div class="architectural-bento-grid">
-          
-          <!-- Bento Box 1: Core Philosophy -->
-          <article class="bento-box bento-span-large">
-            <div class="box-meta-line">
-              <span class="box-tag">PHILOSOPHY</span>
-              <span class="box-circuit">PUNE &bull; DELHI CORRIDOR</span>
-            </div>
-            <h3 class="bento-headline">Aerodynamic Code with Zero Latency</h3>
-            <p class="bento-body">
-              In Formula 1, ten milliseconds is the difference between pole position and midfield obscurity. 
-              I bring that exact aerodynamic obsession to software architecture. Whether eliminating query drag 
-              in <strong>PostgreSQL</strong>, optimizing state lifecycles in <strong>React</strong>, or engineering non-blocking 
-              services in <strong>Node.js and Express</strong>, the objective is absolute precision.
-            </p>
-            <p class="bento-body">
-              As an <strong>aspiring entrepreneur</strong> based out of the dual technology hubs of <strong>Pune and Delhi</strong>, 
-              I treat software as high-performance commercial machinery. I focus on building products that address real industry 
-              inefficiencies and scale from initial prototype to enterprise stability with speed.
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <h1 class="hero-headline">
+              The AI that drafts.<br>
+              <em>You</em> that approves.
+            </h1>
+            <p class="hero-sub">
+              SnAI connects to your tools, reads context, writes drafts — and waits for your sign-off before anything ships. No rogue automations. No surprises.
             </p>
 
-            <blockquote class="founder-editorial-quote">
-              <p>&ldquo;Championships are not won on the straights. They are won by braking later, turning with mathematical precision, and accelerating ruthlessly out of every corner.&rdquo;</p>
-              <cite>&mdash; Heyak &bull; Full-Stack Engineer &amp; Founder</cite>
-            </blockquote>
-          </article>
-
-          <!-- Bento Box 2: Telemetry Specifications -->
-          <article class="bento-box">
-            <div class="box-meta-line">
-              <span class="box-tag">SPECIFICATIONS</span>
+            <div class="hero-ctas">
+              <a href="#demo" class="btn btn-primary">Request early access</a>
+              <a href="#product-demo" class="btn btn-ghost">Watch 2-min demo →</a>
             </div>
-            <div class="spec-sheet">
-              <div class="spec-row">
-                <span class="spec-title">BASE CIRCUIT</span>
-                <strong class="spec-detail">Pune / Delhi, India</strong>
-              </div>
-              <div class="spec-row">
-                <span class="spec-title">ENGINEERING STACKS</span>
-                <strong class="spec-detail">MERN &bull; PERN Systems</strong>
-              </div>
-              <div class="spec-row">
-                <span class="spec-title">COMPUTATIONAL AGILITY</span>
-                <strong class="spec-detail">DSA &bull; Spatial/Temporal Tuning</strong>
-              </div>
-              <div class="spec-row">
-                <span class="spec-title">VERSION CONTROL</span>
-                <strong class="spec-detail">Git &bull; CI/CD Pipelines</strong>
-              </div>
-              <div class="spec-row">
-                <span class="spec-title">VENTURE FOCUS</span>
-                <strong class="spec-detail">B2B SaaS &bull; High-Velocity Engines</strong>
-              </div>
-            </div>
-          </article>
 
-          <!-- Bento Box 3: Palmares Track Record -->
-          <article class="bento-box">
-            <div class="box-meta-line">
-              <span class="box-tag">TRACK RECORD</span>
-            </div>
-            <ul class="palmares-list">
-              <li>
-                <span class="palmares-accent">&bull;</span>
-                <div>
-                  <strong>Architected Enterprise Engines:</strong> Deployed end-to-end MERN &amp; PERN platforms handling heavy concurrent queries.
-                </div>
-              </li>
-              <li>
-                <span class="palmares-accent">&bull;</span>
-                <div>
-                  <strong>Algorithmic Excellence:</strong> Solved complex DSA problems across graphs, dynamic programming, and data structures.
-                </div>
-              </li>
-              <li>
-                <span class="palmares-accent">&bull;</span>
-                <div>
-                  <strong>Automated Pit Stops (VCS):</strong> Built Git CI/CD deployment pipelines with zero-downtime rollouts.
-                </div>
-              </li>
-              <li>
-                <span class="palmares-accent">&bull;</span>
-                <div>
-                  <strong>Commercial Strategy:</strong> Formulated MVP roadmaps, conducted user discovery, and designed scalable go-to-market funnels.
-                </div>
-              </li>
-            </ul>
-          </article>
-
-          <!-- Bento Box 4: The Garage & Tooling -->
-          <article class="bento-box">
-            <div class="box-meta-line">
-              <span class="box-tag">TYRE COMPOUNDS</span>
-            </div>
-            <div class="compounds-container">
-              <div class="compound-card compound-soft">
-                <span class="compound-pip pip-red"></span>
-                <div class="compound-meta">
-                  <strong>SOFT TYRE &bull; SPRINT</strong>
-                  <span>Rapid 48hr Prototyping &amp; MVP Launch</span>
-                </div>
+            <!-- Social proof row -->
+            <div class="social-proof-row">
+              <div class="rating-badge">
+                <div class="stars">★★★★★</div>
+                <span class="rating-text">4.9 / 5 on G2</span>
               </div>
-              <div class="compound-card compound-medium">
-                <span class="compound-pip pip-gold"></span>
-                <div class="compound-meta">
-                  <strong>MEDIUM TYRE &bull; AGILITY</strong>
-                  <span>Scalable Production Infrastructure</span>
-                </div>
+              <span class="proof-divider"></span>
+              <div class="proof-metric">
+                <strong>12,000+</strong>
+                <span>actions reviewed</span>
               </div>
-              <div class="compound-card compound-hard">
-                <span class="compound-pip pip-silver"></span>
-                <div class="compound-meta">
-                  <strong>HARD TYRE &bull; ENDURANCE</strong>
-                  <span>High-Availability Distributed Systems</span>
-                </div>
+              <span class="proof-divider"></span>
+              <div class="proof-metric">
+                <strong>99.1%</strong>
+                <span>approval rate</span>
               </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SECTION 5: PALMARES (GRAND PRIX SEASONS) ==================== -->
-    <section id="experience" class="section experience-section">
-      <div class="luxury-container">
-        <!-- Section Header -->
-        <div class="editorial-header">
-          <div class="header-pre-tag">
-            <span class="tag-accent-line"></span>
-            <span>CHAMPIONSHIP STINTS &bull; RACING PALMARES</span>
-          </div>
-          <h2 class="editorial-heading">EXPERIENCE &amp; SEASONS COMPLETED</h2>
-          <p class="editorial-description">
-            A chronological timeline of championship stints, technical pit stops, and engineering positions held 
-            across major software circuits.
-          </p>
-        </div>
-
-        <!-- Palmares Timeline -->
-        <div class="palmares-timeline">
-
-          <!-- STINT 1 -->
-          <div class="timeline-row">
-            <div class="stint-date-cell">
-              <span class="stint-period">2024 &mdash; PRESENT</span>
-              <span class="stint-compound-tag soft-badge">STINT 1 &bull; SOFT COMPOUND</span>
-            </div>
-            <div class="stint-spine-cell">
-              <span class="spine-node"></span>
-              <span class="spine-line"></span>
-            </div>
-            <div class="stint-detail-card card-ferrari-border">
-              <div class="stint-card-head">
-                <div class="stint-title-group">
-                  <h3 class="stint-role-title">Lead Full-Stack Engineer &amp; Product Builder</h3>
-                  <span class="stint-circuit-name">TECH PADDOCK // PUNE &amp; DELHI CORRIDOR</span>
-                </div>
-                <span class="stint-rank-badge">P1 DRIVER</span>
-              </div>
-              <p class="stint-summary">
-                Directing the architecture and deployment of enterprise-grade MERN and PERN applications. 
-                Leading architectural sprints, orchestrating continuous integration workflows using Git VCS, and reducing database query latencies by 40% through intelligent caching strategies.
-              </p>
-              <div class="stint-chip-row">
-                <span class="clean-chip">React 19</span>
-                <span class="clean-chip">Node.js</span>
-                <span class="clean-chip">PostgreSQL</span>
-                <span class="clean-chip">MongoDB</span>
-                <span class="clean-chip">Docker</span>
-                <span class="clean-chip">VCS Branching</span>
+              <span class="proof-divider"></span>
+              <div class="proof-metric">
+                <strong>0</strong>
+                <span>unauthorized actions</span>
               </div>
             </div>
           </div>
 
-          <!-- STINT 2 -->
-          <div class="timeline-row">
-            <div class="stint-date-cell">
-              <span class="stint-period">2023 &mdash; 2024</span>
-              <span class="stint-compound-tag medium-badge">STINT 2 &bull; MEDIUM COMPOUND</span>
+          <!-- Hero approval UI card -->
+          <div class="hero-ui-card" aria-hidden="true">
+            <div class="ui-card-header">
+              <span class="ui-card-label">SnAI Agent · Health team</span>
+              <span class="status-badge badge-thinking">● Thinking</span>
             </div>
-            <div class="stint-spine-cell">
-              <span class="spine-node"></span>
-              <span class="spine-line"></span>
-            </div>
-            <div class="stint-detail-card card-mercedes-border">
-              <div class="stint-card-head">
-                <div class="stint-title-group">
-                  <h3 class="stint-role-title">Full-Stack Developer &amp; Systems Contender</h3>
-                  <span class="stint-circuit-name">HIGH VELOCITY SOFTWARE LABS</span>
+            <div class="ui-card-body">
+              <div class="agent-action-row">
+                <div class="action-icon">📋</div>
+                <div class="action-text">
+                  <div class="action-title">Drafted referral summary for Marcus L.</div>
+                  <div class="action-meta">EMR read · 3 sources cited · 2 min ago</div>
                 </div>
-                <span class="stint-rank-badge">PODIUM FINISH</span>
               </div>
-              <p class="stint-summary">
-                Constructed modular REST APIs, designed responsive frontend interfaces, and implemented automated end-to-end testing suites. 
-                Collaborated closely with cross-functional product teams to deliver high-converting user interfaces and scalable databases.
-              </p>
-              <div class="stint-chip-row">
-                <span class="clean-chip">Express.js</span>
-                <span class="clean-chip">PostgreSQL</span>
-                <span class="clean-chip">REST APIs</span>
-                <span class="clean-chip">Git &amp; GitHub</span>
-                <span class="clean-chip">Modern CSS</span>
+              <div class="draft-preview">
+                <div class="draft-label">DRAFT SUMMARY</div>
+                <p class="draft-content">Patient Marcus L. (DOB 02/14/1978) referred to cardiology for elevated troponin levels following ED visit. Recommended follow-up within 72 hours…</p>
+              </div>
+              <div class="approval-actions">
+                <button class="approve-btn" onclick="this.closest('.hero-ui-card').classList.add('approved')">✓ Approve &amp; Send</button>
+                <button class="edit-btn">✎ Edit draft</button>
+                <button class="reject-btn">✕ Reject</button>
               </div>
             </div>
-          </div>
-
-          <!-- STINT 3 -->
-          <div class="timeline-row">
-            <div class="stint-date-cell">
-              <span class="stint-period">2022 &mdash; 2023</span>
-              <span class="stint-compound-tag hard-badge">STINT 3 &bull; HARD COMPOUND</span>
+            <div class="approved-overlay">
+              <div class="approved-check">✓</div>
+              <div class="approved-text">Approved &amp; sent</div>
+              <div class="approved-sub">Logged · 14:38 · Dr. Chen</div>
             </div>
-            <div class="stint-spine-cell">
-              <span class="spine-node"></span>
-              <span class="spine-line"></span>
-            </div>
-            <div class="stint-detail-card card-redbull-border">
-              <div class="stint-card-head">
-                <div class="stint-title-group">
-                  <h3 class="stint-role-title">Algorithmic Systems &amp; Junior Software Driver</h3>
-                  <span class="stint-circuit-name">ALGORITHMIC ACADEMY &amp; FOUNDATIONAL LAB</span>
-                </div>
-                <span class="stint-rank-badge">FASTEST ROOKIE LAP</span>
-              </div>
-              <p class="stint-summary">
-                Deep-dived into foundational Data Structures and Algorithms (DSA), asymptotic complexity analysis, 
-                and core web standards (HTML5, modern CSS, JavaScript). Competed in hackathons and competitive programming sprints.
-              </p>
-              <div class="stint-chip-row">
-                <span class="clean-chip">DSA Foundations</span>
-                <span class="clean-chip">C++ &amp; Java</span>
-                <span class="clean-chip">Algorithms</span>
-                <span class="clean-chip">Web Standards</span>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SECTION 6: CONTACT & SEARCH DISPATCH BAR ==================== -->
-    <section id="contact" class="section contact-section">
-      <div class="luxury-container">
-        <!-- Section Header -->
-        <div class="editorial-header">
-          <div class="header-pre-tag">
-            <span class="tag-accent-line"></span>
-            <span>PIT-TO-CAR RADIO FREQUENCY &bull; 450.250 MHz</span>
-          </div>
-          <h2 class="editorial-heading">INITIATE PITWALL TRANSMISSION</h2>
-          <p class="editorial-description">
-            Direct communication channel. Seeking a high-performance Full-Stack Engineer, 
-            startup co-founder, or distributed systems architect? Transmit your inquiry below.
-          </p>
-        </div>
-
-        <!-- Executive Radio Console Card -->
-        <div class="executive-console-card">
-          <div class="console-head-bar">
-            <div class="console-freq">
-              <span class="console-signal-dot"></span>
-              <span>FREQUENCY: <strong>450.250 MHz // HEYAK_SCUDERIA_01</strong></span>
-            </div>
-            <div class="console-status-pill">LIVE TRANSMISSION OPEN</div>
-          </div>
-
-          <!-- Clean Search & Email Dispatch Bar -->
-          <div class="console-dispatch-cluster">
-            <div class="dispatch-guidance">
-              <span class="prompt-caret">&gt;</span> ENTER INQUIRY OR TOPIC TO DISPATCH EMAIL:
-            </div>
-
-            <form action="mailto:contact@heyak.dev" method="GET" class="clean-dispatch-form">
-              <div class="input-container">
-                <svg viewBox="0 0 24 24" class="search-lens-svg" fill="none" stroke="currentColor" stroke-width="2">
-                  <circle cx="11" cy="11" r="8"></circle>
-                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                </svg>
-                <input 
-                  type="text" 
-                  name="subject" 
-                  class="clean-search-input" 
-                  placeholder="Enter inquiry topic (e.g. 'Engineering Collaboration / Startup Venture')..." 
-                  required
-                >
-                <input 
-                  type="hidden" 
-                  name="body" 
-                  value="Hello Heyak, I reviewed your Scuderia Portfolio and would like to connect regarding an opportunity in Pune / Delhi."
-                >
-              </div>
-              <button type="submit" class="clean-submit-btn">
-                <span>TRANSMIT EMAIL</span>
-                <span class="btn-arrow">&rarr;</span>
-              </button>
-            </form>
-          </div>
-
-          <!-- Paddock Information Grid -->
-          <div class="console-meta-grid">
-            <div class="meta-box">
-              <span class="meta-box-label">HOME BASE / CIRCUIT</span>
-              <strong class="meta-box-val">PUNE &bull; DELHI, INDIA</strong>
-              <span class="meta-box-sub">Available for Remote &amp; On-Site Deployments</span>
-            </div>
-
-            <div class="meta-box">
-              <span class="meta-box-label">DIRECT PITWALL EMAIL</span>
-              <a href="mailto:contact@heyak.dev" class="meta-box-link">contact@heyak.dev</a>
-              <span class="meta-box-sub">Response Window: &lt; 24 Hours</span>
-            </div>
-
-            <div class="meta-box">
-              <span class="meta-box-label">GRID STATUS</span>
-              <strong class="meta-box-val mono-green">OPEN TO VENTURES</strong>
-              <span class="meta-box-sub">Full-Stack Roles &amp; Startup Initiatives</span>
-            </div>
-
-            <div class="meta-box">
-              <span class="meta-box-label">PADDOCK CHANNELS</span>
-              <div class="paddock-links">
-                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="meta-link">GitHub</a>
-                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="meta-link">LinkedIn</a>
-                <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="meta-link">Twitter / X</a>
-                <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" class="meta-link">LeetCode</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Bottom Micro-Strip -->
-          <div class="console-foot-strip">
-            <span>SCUDERIA PRECISION &bull; ZERO DRAG &bull; MAXIMUM VELOCITY</span>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- ==================== SECTION 2: INTERACTIVE PRODUCT DEMO STAGE ==================== -->
+    <section class="section demo-section" id="product-demo">
+      <div class="container">
+        <div class="section-label">Product demo</div>
+        <h2 class="section-heading">See the loop in action</h2>
+        <p class="section-sub">Switch between workflows. Watch the agent draft, flag, and queue — then see how humans review and approve in real time.</p>
+
+        <!-- Scenario Tabs -->
+        <div class="demo-tabs" role="tablist">
+          <input type="radio" name="demo-tab" id="tab-health" class="sr-only" checked>
+          <input type="radio" name="demo-tab" id="tab-hr" class="sr-only">
+          <input type="radio" name="demo-tab" id="tab-security" class="sr-only">
+
+          <label for="tab-health" class="demo-tab-label" role="tab">
+            <span class="tab-icon">🏥</span> Health / Referrals
+          </label>
+          <label for="tab-hr" class="demo-tab-label" role="tab">
+            <span class="tab-icon">👥</span> HR / Policy
+          </label>
+          <label for="tab-security" class="demo-tab-label" role="tab">
+            <span class="tab-icon">🔒</span> Security / Access
+          </label>
+        </div>
+
+        <!-- Demo Stage -->
+        <div class="demo-stage">
+          <!-- Health Panel -->
+          <div class="demo-panel panel-health">
+            <div class="demo-left">
+              <div class="workflow-label">Agent activity</div>
+              <div class="workflow-steps">
+                <div class="wf-step done">
+                  <div class="wf-dot"></div>
+                  <div class="wf-info">
+                    <div class="wf-name">Read patient EMR</div>
+                    <div class="wf-meta">EMR · read-only · 0.8s</div>
+                  </div>
+                  <span class="badge-approved">Done</span>
+                </div>
+                <div class="wf-step done">
+                  <div class="wf-dot"></div>
+                  <div class="wf-info">
+                    <div class="wf-name">Retrieve lab results</div>
+                    <div class="wf-meta">Lab API · read-only · 1.1s</div>
+                  </div>
+                  <span class="badge-approved">Done</span>
+                </div>
+                <div class="wf-step active">
+                  <div class="wf-dot pulse"></div>
+                  <div class="wf-info">
+                    <div class="wf-name">Draft referral summary</div>
+                    <div class="wf-meta">GPT-4o · generating…</div>
+                  </div>
+                  <span class="badge-pending">Drafting</span>
+                </div>
+                <div class="wf-step waiting">
+                  <div class="wf-dot empty"></div>
+                  <div class="wf-info">
+                    <div class="wf-name">Send to cardiologist</div>
+                    <div class="wf-meta">Email · awaiting approval</div>
+                  </div>
+                  <span class="badge-needs-approval">Needs approval</span>
+                </div>
+              </div>
+            </div>
+            <div class="demo-right">
+              <div class="approval-queue-header">
+                <span>Approval queue</span>
+                <span class="queue-count">1 pending</span>
+              </div>
+              <div class="queue-card">
+                <div class="queue-card-top">
+                  <strong>Referral: Marcus L. → Dr. Patel, Cardiology</strong>
+                  <span class="badge-urgent">Urgent</span>
+                </div>
+                <div class="queue-card-preview">Patient referred for elevated troponin. Follow-up within 72 hrs recommended. All labs attached.</div>
+                <div class="queue-card-actions">
+                  <button class="btn-approve-sm">Approve</button>
+                  <button class="btn-edit-sm">Edit</button>
+                  <button class="btn-reject-sm">Reject</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- HR Panel -->
+          <div class="demo-panel panel-hr">
+            <div class="demo-left">
+              <div class="workflow-label">Agent activity</div>
+              <div class="workflow-steps">
+                <div class="wf-step done">
+                  <div class="wf-dot"></div>
+                  <div class="wf-info">
+                    <div class="wf-name">Read employee inquiry</div>
+                    <div class="wf-meta">Slack · read-only · 0.3s</div>
+                  </div>
+                  <span class="badge-approved">Done</span>
+                </div>
+                <div class="wf-step done">
+                  <div class="wf-dot"></div>
+                  <div class="wf-info">
+                    <div class="wf-name">Search policy handbook</div>
+                    <div class="wf-meta">Notion · read-only · 0.6s</div>
+                  </div>
+                  <span class="badge-approved">Done</span>
+                </div>
+                <div class="wf-step active">
+                  <div class="wf-dot pulse"></div>
+                  <div class="wf-info">
+                    <div class="wf-name">Draft policy reply</div>
+                    <div class="wf-meta">GPT-4o · drafting…</div>
+                  </div>
+                  <span class="badge-pending">Drafting</span>
+                </div>
+                <div class="wf-step waiting">
+                  <div class="wf-dot empty"></div>
+                  <div class="wf-info">
+                    <div class="wf-name">Reply on Slack</div>
+                    <div class="wf-meta">Slack · awaiting approval</div>
+                  </div>
+                  <span class="badge-needs-approval">Needs approval</span>
+                </div>
+              </div>
+            </div>
+            <div class="demo-right">
+              <div class="approval-queue-header">
+                <span>Approval queue</span>
+                <span class="queue-count">2 pending</span>
+              </div>
+              <div class="queue-card">
+                <div class="queue-card-top">
+                  <strong>Parental leave policy reply → Aisha K.</strong>
+                  <span class="badge-approved">Standard</span>
+                </div>
+                <div class="queue-card-preview">Per §4.2 of the handbook, full-time employees are entitled to 16 weeks of parental leave at full pay…</div>
+                <div class="queue-card-actions">
+                  <button class="btn-approve-sm">Approve</button>
+                  <button class="btn-edit-sm">Edit</button>
+                  <button class="btn-reject-sm">Reject</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Security Panel -->
+          <div class="demo-panel panel-security">
+            <div class="demo-left">
+              <div class="workflow-label">Agent activity</div>
+              <div class="workflow-steps">
+                <div class="wf-step done">
+                  <div class="wf-dot"></div>
+                  <div class="wf-info">
+                    <div class="wf-name">Review access request</div>
+                    <div class="wf-meta">Jira · read-only · 0.4s</div>
+                  </div>
+                  <span class="badge-approved">Done</span>
+                </div>
+                <div class="wf-step done">
+                  <div class="wf-dot"></div>
+                  <div class="wf-info">
+                    <div class="wf-name">Check Okta role matrix</div>
+                    <div class="wf-meta">Okta · read-only · 0.9s</div>
+                  </div>
+                  <span class="badge-approved">Done</span>
+                </div>
+                <div class="wf-step active">
+                  <div class="wf-dot pulse"></div>
+                  <div class="wf-info">
+                    <div class="wf-name">Draft access recommendation</div>
+                    <div class="wf-meta">GPT-4o · analyzing…</div>
+                  </div>
+                  <span class="badge-pending">Drafting</span>
+                </div>
+                <div class="wf-step waiting">
+                  <div class="wf-dot empty"></div>
+                  <div class="wf-info">
+                    <div class="wf-name">Provision in Okta</div>
+                    <div class="wf-meta">Okta · write · awaiting approval</div>
+                  </div>
+                  <span class="badge-needs-approval">Needs approval</span>
+                </div>
+              </div>
+            </div>
+            <div class="demo-right">
+              <div class="approval-queue-header">
+                <span>Approval queue</span>
+                <span class="queue-count">1 pending</span>
+              </div>
+              <div class="queue-card">
+                <div class="queue-card-top">
+                  <strong>Access: Prod DB → James T. (Contractor)</strong>
+                  <span class="badge-urgent">Review required</span>
+                </div>
+                <div class="queue-card-preview">Contractor role. Limited to read-only on reporting schema. Recommend 30-day expiry. Manager approval required.</div>
+                <div class="queue-card-actions">
+                  <button class="btn-approve-sm">Approve</button>
+                  <button class="btn-edit-sm">Edit</button>
+                  <button class="btn-reject-sm">Reject</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Replay / Skip controls -->
+        <div class="demo-controls">
+          <button class="replay-btn" onclick="this.classList.add('replaying'); setTimeout(() => this.classList.remove('replaying'), 1200)">
+            <span class="replay-icon">⟳</span> Replay flow
+          </button>
+          <span class="demo-note">All agent writes require human approval before execution</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3: PROBLEM & NARRATIVE ==================== -->
+    <section class="section narrative-section" id="why">
+      <div class="container">
+        <div class="narrative-layout">
+          <div class="narrative-eyebrow">The problem with fully-automated AI</div>
+          <div class="narrative-columns">
+            <div class="narrative-col primary-col">
+              <h2 class="narrative-headline">
+                Automation without oversight isn't efficiency.<br>
+                <em>It's a liability.</em>
+              </h2>
+            </div>
+            <div class="narrative-col secondary-col">
+              <p>When AI acts without review — sending emails, provisioning access, filing documents — it makes confident mistakes that are painful to undo. Regulated industries can't afford that.</p>
+              <p>We designed SnAI around a different model: the agent does the reading, the reasoning, and the drafting. You do the sign-off. Every action. Every time.</p>
+              <p>The result is a system that moves faster than any human team, with accountability baked in at every step.</p>
+              <div class="narrative-attribution">
+                <div class="attribution-avatar">AK</div>
+                <div>
+                  <div class="attribution-name">Ayesha Khan, CEO</div>
+                  <div class="attribution-role">Co-founder, SnAI</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: TEAM USE CASES ==================== -->
+    <section class="section use-cases-section" id="use-cases">
+      <div class="container">
+        <div class="section-label">Use cases</div>
+        <h2 class="section-heading">Built for teams that can't afford mistakes</h2>
+
+        <div class="use-case-cards">
+          <div class="use-case-card">
+            <div class="uc-icon">🏥</div>
+            <h3 class="uc-title">Health &amp; Clinical</h3>
+            <p class="uc-desc">Referral summaries, prior auth drafts, care plan updates — drafted from EMR data, approved by clinical staff before they reach a patient or payer.</p>
+            <a href="#demo" class="uc-link">See clinical workflow →</a>
+          </div>
+          <div class="use-case-card">
+            <div class="uc-icon">👥</div>
+            <h3 class="uc-title">HR &amp; People Ops</h3>
+            <p class="uc-desc">Policy Q&amp;A, offer letter drafts, onboarding sequences — grounded in your handbook, reviewed by HR before they hit any inbox.</p>
+            <a href="#demo" class="uc-link">See HR workflow →</a>
+          </div>
+          <div class="use-case-card">
+            <div class="uc-icon">🔒</div>
+            <h3 class="uc-title">Security &amp; IT</h3>
+            <p class="uc-desc">Access reviews, permission change recommendations, incident summaries — informed by your Okta and Datadog data, approved before any system is touched.</p>
+            <a href="#demo" class="uc-link">See security workflow →</a>
+          </div>
+        </div>
+
+        <!-- Customer quotes -->
+        <div class="customer-quotes">
+          <div class="quote-card">
+            <p class="quote-text">"We replaced 60% of our manual referral prep work. The agent drafts, our coordinators spend 90 seconds reviewing — not 20 minutes writing."</p>
+            <div class="quote-attr">
+              <div class="quote-avatar">SC</div>
+              <div>
+                <div class="quote-name">Dr. Sarah Chen</div>
+                <div class="quote-role">Medical Director, Meridian Health Group</div>
+              </div>
+            </div>
+          </div>
+          <div class="quote-card">
+            <p class="quote-text">"Every IT team asks 'what if the AI does something wrong?' SnAI's answer is: it can't, because it always waits for a human. That's what got us through procurement."</p>
+            <div class="quote-attr">
+              <div class="quote-avatar">RO</div>
+              <div>
+                <div class="quote-name">Rafael Osei</div>
+                <div class="quote-role">Head of IT Security, Finbridge Capital</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: ONBOARDING FLOW ==================== -->
+    <section class="section onboarding-section" id="how-it-works">
+      <div class="container">
+        <div class="section-label">How it works</div>
+        <h2 class="section-heading">Three steps to your first approved draft</h2>
+
+        <div class="onboarding-steps">
+          <div class="onboarding-step">
+            <div class="step-num">01</div>
+            <div class="step-content">
+              <h3 class="step-title">Tell us the task</h3>
+              <p class="step-desc">Describe what your team repeats every day — referral summaries, policy replies, access reviews. We configure the agent's scope and read permissions.</p>
+            </div>
+          </div>
+          <div class="onboarding-connector"></div>
+          <div class="onboarding-step">
+            <div class="step-num">02</div>
+            <div class="step-content">
+              <h3 class="step-title">Connect with read-only scopes</h3>
+              <p class="step-desc">OAuth or API key, read-only. SnAI never requests write access to your tools upfront — it only asks for approval at the moment of action.</p>
+            </div>
+          </div>
+          <div class="onboarding-connector"></div>
+          <div class="onboarding-step">
+            <div class="step-num">03</div>
+            <div class="step-content">
+              <h3 class="step-title">Review and tune first drafts</h3>
+              <p class="step-desc">Your team reviews the first batch. Edit, approve, reject. The agent calibrates to your preferences within 10–15 iterations — usually one working week.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 6A: TASK WALKTHROUGH ==================== -->
+    <section class="section walkthrough-section" id="walkthrough">
+      <div class="container">
+        <div class="section-label">End-to-end flow</div>
+        <h2 class="section-heading">From intake to audit log in one loop</h2>
+
+        <div class="walkthrough-layout">
+          <div class="walkthrough-steps">
+            <div class="walk-step active-step">
+              <div class="walk-num">1</div>
+              <div class="walk-info">
+                <div class="walk-title">Intake &amp; Read</div>
+                <div class="walk-detail">Agent reads from connected sources — EMR, Slack, Jira, Sheets. No data leaves your systems. Read-only at all times.</div>
+              </div>
+            </div>
+            <div class="walk-connector"></div>
+            <div class="walk-step">
+              <div class="walk-num">2</div>
+              <div class="walk-info">
+                <div class="walk-title">Reason &amp; Draft</div>
+                <div class="walk-detail">Agent reasons over context, cites sources, and produces a structured draft. Confidence score and source links are shown to reviewers.</div>
+              </div>
+            </div>
+            <div class="walk-connector"></div>
+            <div class="walk-step">
+              <div class="walk-num">3</div>
+              <div class="walk-info">
+                <div class="walk-title">Human Approval</div>
+                <div class="walk-detail">Draft appears in the approval queue. Reviewer approves, edits, or rejects. <strong>Nothing executes without this step.</strong></div>
+              </div>
+            </div>
+            <div class="walk-connector"></div>
+            <div class="walk-step">
+              <div class="walk-num">4</div>
+              <div class="walk-info">
+                <div class="walk-title">Execute &amp; Log</div>
+                <div class="walk-detail">Approved action runs. Timestamp, reviewer identity, and diff are written to the immutable audit log automatically.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Permissions Matrix -->
+          <div class="permissions-matrix">
+            <div class="matrix-header">Permissions matrix</div>
+            <div class="matrix-table">
+              <div class="matrix-row matrix-head">
+                <div>Action type</div>
+                <div>Status</div>
+              </div>
+              <div class="matrix-row">
+                <div>Read from connected tools</div>
+                <div><span class="perm-allowed">✓ Allowed</span></div>
+              </div>
+              <div class="matrix-row">
+                <div>Generate a draft / summary</div>
+                <div><span class="perm-allowed">✓ Allowed</span></div>
+              </div>
+              <div class="matrix-row">
+                <div>Send email / message</div>
+                <div><span class="perm-needs">⚡ Needs approval</span></div>
+              </div>
+              <div class="matrix-row">
+                <div>Update a record or file</div>
+                <div><span class="perm-needs">⚡ Needs approval</span></div>
+              </div>
+              <div class="matrix-row">
+                <div>Provision / revoke access</div>
+                <div><span class="perm-needs">⚡ Needs approval</span></div>
+              </div>
+              <div class="matrix-row">
+                <div>Delete data</div>
+                <div><span class="perm-never">✕ Never</span></div>
+              </div>
+              <div class="matrix-row">
+                <div>Modify audit log</div>
+                <div><span class="perm-never">✕ Never</span></div>
+              </div>
+              <div class="matrix-row">
+                <div>Self-escalate permissions</div>
+                <div><span class="perm-never">✕ Never</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Audit Log Timeline -->
+        <div class="audit-log">
+          <div class="audit-log-header">
+            <div class="audit-log-title">
+              <span class="audit-live-dot"></span>
+              Audit log — live stream
+            </div>
+            <div class="audit-filters">
+              <button class="filter-btn filter-active">All</button>
+              <button class="filter-btn">Approved</button>
+              <button class="filter-btn">Rejected</button>
+              <button class="filter-btn">Edited</button>
+            </div>
+            <button class="export-btn">↓ Export CSV</button>
+          </div>
+          <div class="audit-timeline">
+            <div class="audit-entry">
+              <div class="audit-time">14:38:02</div>
+              <div class="audit-action">Referral summary sent — Marcus L. → Cardiology</div>
+              <div class="audit-who">Dr. Chen · <span class="audit-status-approved">Approved</span></div>
+            </div>
+            <div class="audit-entry">
+              <div class="audit-time">14:35:17</div>
+              <div class="audit-action">Policy reply edited + sent — Parental leave → Aisha K.</div>
+              <div class="audit-who">HR Team · <span class="audit-status-edited">Edited</span></div>
+            </div>
+            <div class="audit-entry">
+              <div class="audit-time">14:31:44</div>
+              <div class="audit-action">Access review rejected — Prod DB for James T.</div>
+              <div class="audit-who">Rafael O. · <span class="audit-status-rejected">Rejected</span></div>
+            </div>
+            <div class="audit-entry">
+              <div class="audit-time">14:29:03</div>
+              <div class="audit-action">Prior auth draft approved — Blue Cross submission</div>
+              <div class="audit-who">Billing team · <span class="audit-status-approved">Approved</span></div>
+            </div>
+            <div class="audit-entry">
+              <div class="audit-time">14:22:55</div>
+              <div class="audit-action">Onboarding email sent — New hire Priya S.</div>
+              <div class="audit-who">HR Team · <span class="audit-status-approved">Approved</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Results metrics -->
+        <div class="results-metrics">
+          <div class="result-card">
+            <div class="result-num">73%</div>
+            <div class="result-label">Time saved per task</div>
+            <div class="result-sub">vs. fully manual process</div>
+          </div>
+          <div class="result-card">
+            <div class="result-num">99.1%</div>
+            <div class="result-label">Approval rate</div>
+            <div class="result-sub">first-pass drafts approved or approved after edit</div>
+          </div>
+          <div class="result-card">
+            <div class="result-num">100%</div>
+            <div class="result-label">Audit coverage</div>
+            <div class="result-sub">every action logged, timestamped, attributed</div>
+          </div>
+          <div class="result-card">
+            <div class="result-num">0</div>
+            <div class="result-label">Unauthorized actions</div>
+            <div class="result-sub">ever, by design — not by accident</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 7: INTEGRATION FLOW ==================== -->
+    <section class="section integrations-section" id="integrations">
+      <div class="container">
+        <div class="section-label">Integrations</div>
+        <h2 class="section-heading">Context in. Drafts out. You approve.</h2>
+        <p class="section-sub">SnAI connects to the tools your team already uses — read-only, with no persistent tokens stored on our servers.</p>
+
+        <div class="integration-flow" role="img" aria-label="Integration flow diagram">
+          <!-- Source tools -->
+          <div class="int-col int-sources">
+            <div class="int-col-label">Your tools (read)</div>
+            <div class="tool-pill">📋 Okta</div>
+            <div class="tool-pill">💬 Slack</div>
+            <div class="tool-pill">🎫 Jira</div>
+            <div class="tool-pill">📊 Sheets</div>
+            <div class="tool-pill">📄 Notion</div>
+            <div class="tool-pill">📡 Datadog</div>
+          </div>
+
+          <!-- Arrow in -->
+          <div class="int-arrow-col">
+            <div class="int-arrow-line"></div>
+            <div class="int-arrow-label">Context</div>
+          </div>
+
+          <!-- Agent core -->
+          <div class="int-col int-agent">
+            <div class="agent-core-card">
+              <div class="agent-core-logo">Sn<span>AI</span></div>
+              <div class="agent-core-label">Human-in-the-loop agent</div>
+              <div class="agent-steps-mini">
+                <span>Read</span>
+                <span class="mini-arrow">→</span>
+                <span>Reason</span>
+                <span class="mini-arrow">→</span>
+                <span>Draft</span>
+                <span class="mini-arrow">→</span>
+                <span class="mini-approval">✓ Approve</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Arrow out -->
+          <div class="int-arrow-col">
+            <div class="int-arrow-line"></div>
+            <div class="int-arrow-label">Approved actions</div>
+          </div>
+
+          <!-- Destination tools -->
+          <div class="int-col int-destinations">
+            <div class="int-col-label">Your tools (write, after approval)</div>
+            <div class="tool-pill">✉️ Gmail</div>
+            <div class="tool-pill">💬 Teams</div>
+            <div class="tool-pill">☁️ Salesforce</div>
+            <div class="tool-pill">📋 Okta</div>
+            <div class="tool-pill">🎫 Jira</div>
+            <div class="tool-pill">📄 Notion</div>
+          </div>
+        </div>
+
+        <div class="replay-row">
+          <button class="replay-btn" onclick="this.closest('.integrations-section').querySelectorAll('.int-arrow-line').forEach(el => { el.style.animation = 'none'; setTimeout(() => el.style.animation = '', 10); })">
+            <span class="replay-icon">⟳</span> Replay flow
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 8: DEMO FORM ==================== -->
+    <section class="section demo-form-section" id="demo">
+      <div class="container">
+        <div class="demo-form-layout">
+          <div class="demo-form-copy">
+            <div class="section-label">Get started</div>
+            <h2 class="section-heading">Request a pilot</h2>
+            <p>We run hands-on pilots with 5–20 person teams. You'll see real drafts from real data in 48 hours. No lock-in, no setup fees.</p>
+            <div class="form-trust-badges">
+              <span class="trust-badge">🔒 SOC 2 Type II</span>
+              <span class="trust-badge">📋 HIPAA Ready</span>
+              <span class="trust-badge">🇪🇺 GDPR Compliant</span>
+              <span class="trust-badge">📜 BAA Available</span>
+            </div>
+          </div>
+          <form class="demo-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-name">Full name</label>
+                <input type="text" id="f-name" name="name" placeholder="Dr. Sarah Chen" required>
+              </div>
+              <div class="form-group">
+                <label for="f-email">Work email</label>
+                <input type="email" id="f-email" name="email" placeholder="sarah@meridianhealth.com" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-company">Company</label>
+                <input type="text" id="f-company" name="company" placeholder="Meridian Health Group" required>
+              </div>
+              <div class="form-group">
+                <label for="f-team">Team size</label>
+                <select id="f-team" name="team-size">
+                  <option value="">Select…</option>
+                  <option>1–5 people</option>
+                  <option>5–20 people</option>
+                  <option>20–100 people</option>
+                  <option>100+ people</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="f-use">What would you like the agent to draft?</label>
+              <textarea id="f-use" name="use-case" rows="3" placeholder="e.g. Referral summaries from our EMR data for cardiology…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Request pilot access →</button>
+            <div class="form-footnote">Usually respond within 1 business day. No spam, ever.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 9: SECURITY ==================== -->
+    <section class="section security-section" id="security">
+      <div class="container">
+        <div class="security-layout">
+          <div>
+            <div class="section-label">Trust &amp; security</div>
+            <h2 class="section-heading">Built for regulated industries</h2>
+            <p>We know your data is sensitive. SnAI is designed from the ground up to operate in environments where a single error has real consequences.</p>
+          </div>
+          <div class="security-cards">
+            <div class="security-card">
+              <div class="sec-icon">🔐</div>
+              <h4>SOC 2 Type II certified</h4>
+              <p>Annual third-party audit. Full report available under NDA.</p>
+            </div>
+            <div class="security-card">
+              <div class="sec-icon">🏥</div>
+              <h4>HIPAA-ready</h4>
+              <p>BAA available for clinical and health plan customers on all plans.</p>
+            </div>
+            <div class="security-card">
+              <div class="sec-icon">🔑</div>
+              <h4>Read-only by default</h4>
+              <p>Write permissions are requested per-action, per-approval. Never stored broadly.</p>
+            </div>
+            <div class="security-card">
+              <div class="sec-icon">📜</div>
+              <h4>Immutable audit log</h4>
+              <p>Every action, every reviewer, every edit — append-only, cryptographically signed.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 10: FAQ ==================== -->
+    <section class="section faq-section" id="faq">
+      <div class="container">
+        <div class="faq-layout">
+          <div>
+            <div class="section-label">FAQ</div>
+            <h2 class="section-heading">Common questions</h2>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary class="faq-question">Can the agent act without a human approving?</summary>
+              <div class="faq-answer">No. This is the core design constraint — not a feature toggle. Every action that modifies any external system requires explicit human approval before it executes. If a reviewer is unavailable, the action waits in queue.</div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">What tools does SnAI connect to?</summary>
+              <div class="faq-answer">We currently support Okta, Slack, Jira, Google Sheets, Notion, Datadog, Gmail, Microsoft Teams, Salesforce, and most major EMR systems via FHIR. API-based custom integrations are available on the Enterprise plan.</div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">Does SnAI store our data?</summary>
+              <div class="faq-answer">SnAI does not store source data beyond the duration of a single task run. Drafts are stored for 30 days (configurable). The audit log is retained for 7 years to meet compliance requirements, and is exportable at any time.</div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">How long does onboarding take?</summary>
+              <div class="faq-answer">Most teams are live within 48 hours. The first week is a tuning period — your team reviews drafts and provides feedback. By the end of week two, most teams see 70%+ draft acceptance on first review.</div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">What's the pricing model?</summary>
+              <div class="faq-answer">We price per active reviewer seat per month. No per-action fees. Pilot programs are fixed-fee for 30 days. Contact us for Enterprise or health system pricing with volume discounts.</div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">Is SnAI suitable for small teams?</summary>
+              <div class="faq-answer">Yes — our smallest customers have 3-person teams. The platform scales from a single workflow with one reviewer up to complex multi-team configurations with role-based approval routing.</div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <!-- ==================== EXECUTIVE FOOTER ==================== -->
-  <footer class="luxury-footer">
-    <div class="luxury-container footer-flex">
-      <div class="footer-left">
-        <span class="footer-brand-badge">SCUDERIA</span>
-        <span class="footer-brand-text">HEYAK PORTFOLIO &bull; HTML5 &amp; CSS3 ONLY</span>
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">Sn<span>AI</span></div>
+          <p class="footer-tagline">The AI that drafts.<br>Humans that approve.</p>
+          <div class="footer-newsletter">
+            <input type="email" placeholder="your@email.com" aria-label="Email for newsletter">
+            <button type="submit">Subscribe</button>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <div class="footer-col-title">Product</div>
+            <a href="#product-demo">Demo</a>
+            <a href="#how-it-works">How it works</a>
+            <a href="#integrations">Integrations</a>
+            <a href="#security">Security</a>
+            <a href="#">Changelog</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Use cases</div>
+            <a href="#use-cases">Health &amp; Clinical</a>
+            <a href="#use-cases">HR &amp; People Ops</a>
+            <a href="#use-cases">Security &amp; IT</a>
+            <a href="#">Legal &amp; Compliance</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Company</div>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Careers</a>
+            <a href="#">Press</a>
+            <a href="#demo">Contact</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Legal</div>
+            <a href="#">Privacy policy</a>
+            <a href="#">Terms of service</a>
+            <a href="#">BAA template</a>
+            <a href="#">SOC 2 report</a>
+          </div>
+        </div>
       </div>
-      <div class="footer-mid">
-        <span>BASED IN PUNE / DELHI, INDIA</span>
-      </div>
-      <div class="footer-right">
-        <a href="#driver" class="footer-top-link">
-          <span>BACK TO POLE POSITION</span>
-          <span>&uarr;</span>
-        </a>
+      <div class="footer-bottom">
+        <span>© 2026 SnAI Technologies, Inc.</span>
+        <div class="footer-section-index">
+          <a href="#hero">↑ Hero</a>
+          <a href="#product-demo">Demo</a>
+          <a href="#why">Why</a>
+          <a href="#use-cases">Cases</a>
+          <a href="#walkthrough">Flow</a>
+          <a href="#integrations">Integrations</a>
+        </div>
       </div>
     </div>
   </footer>
+
+  <script>
+    // Form validation
+    const form = document.querySelector('.demo-form');
+    if (form) {
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const btn = form.querySelector('button[type="submit"]');
+        const requiredFields = form.querySelectorAll('[required]');
+        let valid = true;
+        requiredFields.forEach(field => {
+          if (!field.value.trim()) {
+            field.classList.add('invalid');
+            valid = false;
+          } else {
+            field.classList.remove('invalid');
+          }
+        });
+        if (valid) {
+          btn.textContent = '✓ Request received — we\'ll be in touch!';
+          btn.classList.add('success');
+          btn.disabled = true;
+        }
+      });
+      form.querySelectorAll('input, textarea').forEach(el => {
+        el.addEventListener('input', () => el.classList.remove('invalid'));
+      });
+    }
+
+    // Audit log filter buttons
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('filter-active'));
+        btn.classList.add('filter-active');
+      });
+    });
+
+    // Smooth scroll for nav anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          // close mobile nav
+          const toggle = document.getElementById('mobile-nav-toggle');
+          if (toggle) toggle.checked = false;
+        }
+      });
+    });
+
+    // Walk-step click to highlight
+    document.querySelectorAll('.walk-step').forEach(step => {
+      step.addEventListener('click', () => {
+        document.querySelectorAll('.walk-step').forEach(s => s.classList.remove('active-step'));
+        step.classList.add('active-step');
+      });
+    });
+  </script>
 
 </body>
 </html>
