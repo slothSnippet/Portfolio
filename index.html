@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SnAI — Human-in-the-Loop AI Agent Platform</title>
-  <meta name="description" content="AI drafts, humans approve. The only AI agent platform where every action requires human sign-off before it ships.">
+  <title>Akshansh Bhandari — CS (AI/ML) Student & Developer</title>
+  <meta name="description" content="1st-year CS (AI/ML) student at Newton School of Technology. Building projects in C++, web dev, and contributing to open source.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -16,18 +16,24 @@
   <header class="site-header" id="top">
     <div class="container nav-container">
       <a href="#top" class="logo">
-        <span class="logo-mark">Sn</span><span class="logo-word">AI</span>
+        <span class="logo-mark">AB</span>
       </a>
 
       <input type="checkbox" id="mobile-nav-toggle" class="sr-only">
       <nav class="nav-links" role="navigation" aria-label="Main navigation">
-        <a href="#how-it-works">How it works</a>
-        <a href="#use-cases">Use cases</a>
-        <a href="#security">Security</a>
-        <a href="#faq">FAQ</a>
-        <a href="#demo" class="nav-cta">Book a demo</a>
-        <a href="#" class="nav-login">Log in</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#opensource">Open Source</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="nav-cta">Contact me</a>
       </nav>
+
+      <!-- Dark mode toggle -->
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <span class="theme-icon-light">☀</span>
+        <span class="theme-icon-dark">☾</span>
+      </button>
 
       <label for="mobile-nav-toggle" class="mobile-menu-btn" aria-label="Toggle menu">
         <span></span><span></span><span></span>
@@ -37,325 +43,97 @@
 
   <main>
 
-    <!-- ==================== SECTION 1: HERO ==================== -->
+    <!-- ==================== SECTION 1: HERO / ABOUT ==================== -->
     <section class="section hero-section" id="hero">
       <div class="container">
-
-        <!-- Announcement pill -->
         <div class="announcement-pill">
           <span class="pill-dot"></span>
-          <span>Now in private beta &mdash; 40 teams onboarded</span>
+          <span>Open to work &amp; collaborations</span>
           <span class="pill-arrow">→</span>
         </div>
 
         <div class="hero-layout">
           <div class="hero-copy">
+            <p class="hero-eyebrow">Hey, I'm</p>
             <h1 class="hero-headline">
-              The AI that drafts.<br>
-              <em>You</em> that approves.
+              Akshansh<br>
+              <em>Bhandari</em>
             </h1>
             <p class="hero-sub">
-              SnAI connects to your tools, reads context, writes drafts — and waits for your sign-off before anything ships. No rogue automations. No surprises.
+              1st-year B.Tech student in Computer Science (AI &amp; ML) at Newton School of Technology, Pune. I build things with C++, JavaScript, and Python — and I'm always learning something new.
             </p>
 
             <div class="hero-ctas">
-              <a href="#demo" class="btn btn-primary">Request early access</a>
-              <a href="#product-demo" class="btn btn-ghost">Watch 2-min demo →</a>
+              <a href="#projects" class="btn btn-primary">View my work</a>
+              <a href="#contact" class="btn btn-ghost">Get in touch →</a>
             </div>
 
-            <!-- Social proof row -->
             <div class="social-proof-row">
-              <div class="rating-badge">
-                <div class="stars">★★★★★</div>
-                <span class="rating-text">4.9 / 5 on G2</span>
+              <div class="proof-metric">
+                <strong>200+</strong>
+                <span>LeetCode problems</span>
               </div>
               <span class="proof-divider"></span>
               <div class="proof-metric">
-                <strong>12,000+</strong>
-                <span>actions reviewed</span>
+                <strong>10</strong>
+                <span>PRs merged (open source)</span>
               </div>
               <span class="proof-divider"></span>
               <div class="proof-metric">
-                <strong>99.1%</strong>
-                <span>approval rate</span>
-              </div>
-              <span class="proof-divider"></span>
-              <div class="proof-metric">
-                <strong>0</strong>
-                <span>unauthorized actions</span>
+                <strong>100-day</strong>
+                <span>coding streak</span>
               </div>
             </div>
           </div>
 
-          <!-- Hero approval UI card -->
-          <div class="hero-ui-card" aria-hidden="true">
+          <!-- Terminal-style about card -->
+          <div class="hero-ui-card" aria-label="About card">
             <div class="ui-card-header">
-              <span class="ui-card-label">SnAI Agent · Health team</span>
-              <span class="status-badge badge-thinking">● Thinking</span>
+              <span class="ui-card-label">akshansh.sh</span>
+              <span class="status-badge badge-thinking">● Open to work</span>
             </div>
-            <div class="ui-card-body">
-              <div class="agent-action-row">
-                <div class="action-icon">📋</div>
-                <div class="action-text">
-                  <div class="action-title">Drafted referral summary for Marcus L.</div>
-                  <div class="action-meta">EMR read · 3 sources cited · 2 min ago</div>
-                </div>
+            <div class="ui-card-body terminal-body">
+              <div class="term-line"><span class="term-prompt">$</span> <span class="term-cmd">whoami</span></div>
+              <div class="term-out">Akshansh Bhandari</div>
+              <div class="term-line"><span class="term-prompt">$</span> <span class="term-cmd">cat status.txt</span></div>
+              <div class="term-out">1st-year CS (AI/ML) · Newton School of Technology</div>
+              <div class="term-line"><span class="term-prompt">$</span> <span class="term-cmd">cat hobbies.txt</span></div>
+              <div class="term-out term-list">
+                <span>🎱 Billiards</span>
+                <span>🏊 Swimming</span>
+                <span>♠️ Poker</span>
+                <span>📚 Reading</span>
               </div>
-              <div class="draft-preview">
-                <div class="draft-label">DRAFT SUMMARY</div>
-                <p class="draft-content">Patient Marcus L. (DOB 02/14/1978) referred to cardiology for elevated troponin levels following ED visit. Recommended follow-up within 72 hours…</p>
-              </div>
-              <div class="approval-actions">
-                <button class="approve-btn" onclick="this.closest('.hero-ui-card').classList.add('approved')">✓ Approve &amp; Send</button>
-                <button class="edit-btn">✎ Edit draft</button>
-                <button class="reject-btn">✕ Reject</button>
-              </div>
-            </div>
-            <div class="approved-overlay">
-              <div class="approved-check">✓</div>
-              <div class="approved-text">Approved &amp; sent</div>
-              <div class="approved-sub">Logged · 14:38 · Dr. Chen</div>
+              <div class="term-line"><span class="term-prompt">$</span> <span class="term-cmd">cat location.txt</span></div>
+              <div class="term-out">Pune, India</div>
+              <div class="term-line blink-cursor"><span class="term-prompt">$</span> <span class="cursor">▌</span></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== SECTION 2: INTERACTIVE PRODUCT DEMO STAGE ==================== -->
-    <section class="section demo-section" id="product-demo">
-      <div class="container">
-        <div class="section-label">Product demo</div>
-        <h2 class="section-heading">See the loop in action</h2>
-        <p class="section-sub">Switch between workflows. Watch the agent draft, flag, and queue — then see how humans review and approve in real time.</p>
-
-        <!-- Scenario Tabs -->
-        <div class="demo-tabs" role="tablist">
-          <input type="radio" name="demo-tab" id="tab-health" class="sr-only" checked>
-          <input type="radio" name="demo-tab" id="tab-hr" class="sr-only">
-          <input type="radio" name="demo-tab" id="tab-security" class="sr-only">
-
-          <label for="tab-health" class="demo-tab-label" role="tab">
-            <span class="tab-icon">🏥</span> Health / Referrals
-          </label>
-          <label for="tab-hr" class="demo-tab-label" role="tab">
-            <span class="tab-icon">👥</span> HR / Policy
-          </label>
-          <label for="tab-security" class="demo-tab-label" role="tab">
-            <span class="tab-icon">🔒</span> Security / Access
-          </label>
-        </div>
-
-        <!-- Demo Stage -->
-        <div class="demo-stage">
-          <!-- Health Panel -->
-          <div class="demo-panel panel-health">
-            <div class="demo-left">
-              <div class="workflow-label">Agent activity</div>
-              <div class="workflow-steps">
-                <div class="wf-step done">
-                  <div class="wf-dot"></div>
-                  <div class="wf-info">
-                    <div class="wf-name">Read patient EMR</div>
-                    <div class="wf-meta">EMR · read-only · 0.8s</div>
-                  </div>
-                  <span class="badge-approved">Done</span>
-                </div>
-                <div class="wf-step done">
-                  <div class="wf-dot"></div>
-                  <div class="wf-info">
-                    <div class="wf-name">Retrieve lab results</div>
-                    <div class="wf-meta">Lab API · read-only · 1.1s</div>
-                  </div>
-                  <span class="badge-approved">Done</span>
-                </div>
-                <div class="wf-step active">
-                  <div class="wf-dot pulse"></div>
-                  <div class="wf-info">
-                    <div class="wf-name">Draft referral summary</div>
-                    <div class="wf-meta">GPT-4o · generating…</div>
-                  </div>
-                  <span class="badge-pending">Drafting</span>
-                </div>
-                <div class="wf-step waiting">
-                  <div class="wf-dot empty"></div>
-                  <div class="wf-info">
-                    <div class="wf-name">Send to cardiologist</div>
-                    <div class="wf-meta">Email · awaiting approval</div>
-                  </div>
-                  <span class="badge-needs-approval">Needs approval</span>
-                </div>
-              </div>
-            </div>
-            <div class="demo-right">
-              <div class="approval-queue-header">
-                <span>Approval queue</span>
-                <span class="queue-count">1 pending</span>
-              </div>
-              <div class="queue-card">
-                <div class="queue-card-top">
-                  <strong>Referral: Marcus L. → Dr. Patel, Cardiology</strong>
-                  <span class="badge-urgent">Urgent</span>
-                </div>
-                <div class="queue-card-preview">Patient referred for elevated troponin. Follow-up within 72 hrs recommended. All labs attached.</div>
-                <div class="queue-card-actions">
-                  <button class="btn-approve-sm">Approve</button>
-                  <button class="btn-edit-sm">Edit</button>
-                  <button class="btn-reject-sm">Reject</button>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- HR Panel -->
-          <div class="demo-panel panel-hr">
-            <div class="demo-left">
-              <div class="workflow-label">Agent activity</div>
-              <div class="workflow-steps">
-                <div class="wf-step done">
-                  <div class="wf-dot"></div>
-                  <div class="wf-info">
-                    <div class="wf-name">Read employee inquiry</div>
-                    <div class="wf-meta">Slack · read-only · 0.3s</div>
-                  </div>
-                  <span class="badge-approved">Done</span>
-                </div>
-                <div class="wf-step done">
-                  <div class="wf-dot"></div>
-                  <div class="wf-info">
-                    <div class="wf-name">Search policy handbook</div>
-                    <div class="wf-meta">Notion · read-only · 0.6s</div>
-                  </div>
-                  <span class="badge-approved">Done</span>
-                </div>
-                <div class="wf-step active">
-                  <div class="wf-dot pulse"></div>
-                  <div class="wf-info">
-                    <div class="wf-name">Draft policy reply</div>
-                    <div class="wf-meta">GPT-4o · drafting…</div>
-                  </div>
-                  <span class="badge-pending">Drafting</span>
-                </div>
-                <div class="wf-step waiting">
-                  <div class="wf-dot empty"></div>
-                  <div class="wf-info">
-                    <div class="wf-name">Reply on Slack</div>
-                    <div class="wf-meta">Slack · awaiting approval</div>
-                  </div>
-                  <span class="badge-needs-approval">Needs approval</span>
-                </div>
-              </div>
-            </div>
-            <div class="demo-right">
-              <div class="approval-queue-header">
-                <span>Approval queue</span>
-                <span class="queue-count">2 pending</span>
-              </div>
-              <div class="queue-card">
-                <div class="queue-card-top">
-                  <strong>Parental leave policy reply → Aisha K.</strong>
-                  <span class="badge-approved">Standard</span>
-                </div>
-                <div class="queue-card-preview">Per §4.2 of the handbook, full-time employees are entitled to 16 weeks of parental leave at full pay…</div>
-                <div class="queue-card-actions">
-                  <button class="btn-approve-sm">Approve</button>
-                  <button class="btn-edit-sm">Edit</button>
-                  <button class="btn-reject-sm">Reject</button>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Security Panel -->
-          <div class="demo-panel panel-security">
-            <div class="demo-left">
-              <div class="workflow-label">Agent activity</div>
-              <div class="workflow-steps">
-                <div class="wf-step done">
-                  <div class="wf-dot"></div>
-                  <div class="wf-info">
-                    <div class="wf-name">Review access request</div>
-                    <div class="wf-meta">Jira · read-only · 0.4s</div>
-                  </div>
-                  <span class="badge-approved">Done</span>
-                </div>
-                <div class="wf-step done">
-                  <div class="wf-dot"></div>
-                  <div class="wf-info">
-                    <div class="wf-name">Check Okta role matrix</div>
-                    <div class="wf-meta">Okta · read-only · 0.9s</div>
-                  </div>
-                  <span class="badge-approved">Done</span>
-                </div>
-                <div class="wf-step active">
-                  <div class="wf-dot pulse"></div>
-                  <div class="wf-info">
-                    <div class="wf-name">Draft access recommendation</div>
-                    <div class="wf-meta">GPT-4o · analyzing…</div>
-                  </div>
-                  <span class="badge-pending">Drafting</span>
-                </div>
-                <div class="wf-step waiting">
-                  <div class="wf-dot empty"></div>
-                  <div class="wf-info">
-                    <div class="wf-name">Provision in Okta</div>
-                    <div class="wf-meta">Okta · write · awaiting approval</div>
-                  </div>
-                  <span class="badge-needs-approval">Needs approval</span>
-                </div>
-              </div>
-            </div>
-            <div class="demo-right">
-              <div class="approval-queue-header">
-                <span>Approval queue</span>
-                <span class="queue-count">1 pending</span>
-              </div>
-              <div class="queue-card">
-                <div class="queue-card-top">
-                  <strong>Access: Prod DB → James T. (Contractor)</strong>
-                  <span class="badge-urgent">Review required</span>
-                </div>
-                <div class="queue-card-preview">Contractor role. Limited to read-only on reporting schema. Recommend 30-day expiry. Manager approval required.</div>
-                <div class="queue-card-actions">
-                  <button class="btn-approve-sm">Approve</button>
-                  <button class="btn-edit-sm">Edit</button>
-                  <button class="btn-reject-sm">Reject</button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Replay / Skip controls -->
-        <div class="demo-controls">
-          <button class="replay-btn" onclick="this.classList.add('replaying'); setTimeout(() => this.classList.remove('replaying'), 1200)">
-            <span class="replay-icon">⟳</span> Replay flow
-          </button>
-          <span class="demo-note">All agent writes require human approval before execution</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SECTION 3: PROBLEM & NARRATIVE ==================== -->
-    <section class="section narrative-section" id="why">
+    <!-- ==================== SECTION 2: ABOUT ==================== -->
+    <section class="section about-section" id="about">
       <div class="container">
         <div class="narrative-layout">
-          <div class="narrative-eyebrow">The problem with fully-automated AI</div>
+          <div class="narrative-eyebrow section-label">About me</div>
           <div class="narrative-columns">
             <div class="narrative-col primary-col">
               <h2 class="narrative-headline">
-                Automation without oversight isn't efficiency.<br>
-                <em>It's a liability.</em>
+                Building, learning,<br>
+                <em>one commit at a time.</em>
               </h2>
             </div>
             <div class="narrative-col secondary-col">
-              <p>When AI acts without review — sending emails, provisioning access, filing documents — it makes confident mistakes that are painful to undo. Regulated industries can't afford that.</p>
-              <p>We designed SnAI around a different model: the agent does the reading, the reasoning, and the drafting. You do the sign-off. Every action. Every time.</p>
-              <p>The result is a system that moves faster than any human team, with accountability baked in at every step.</p>
+              <p>I'm Akshansh — a first-year CS (AI/ML) student who got hooked on programming by building an ATM machine in C++ and hasn't stopped since. I'm drawn to the intersection of clean code, real-world impact, and continuous improvement.</p>
+              <p>Outside of CS, I play billiards competitively within college, swim regularly, enjoy a good game of poker for the game-theory angle, and read across tech, psychology, and philosophy.</p>
+              <p>I'm currently open to part-time work, internships, and open-source collaborations — especially in AI/ML, web development, and developer tooling.</p>
               <div class="narrative-attribution">
-                <div class="attribution-avatar">AK</div>
+                <div class="attribution-avatar">AB</div>
                 <div>
-                  <div class="attribution-name">Ayesha Khan, CEO</div>
-                  <div class="attribution-role">Co-founder, SnAI</div>
+                  <div class="attribution-name">Akshansh Bhandari</div>
+                  <div class="attribution-role">CS (AI/ML) Student · Newton School of Technology, Pune</div>
                 </div>
               </div>
             </div>
@@ -364,52 +142,326 @@
       </div>
     </section>
 
-    <!-- ==================== SECTION 4: TEAM USE CASES ==================== -->
-    <section class="section use-cases-section" id="use-cases">
+    <!-- ==================== SECTION 3: SKILLS ==================== -->
+    <section class="section skills-section" id="skills">
       <div class="container">
-        <div class="section-label">Use cases</div>
-        <h2 class="section-heading">Built for teams that can't afford mistakes</h2>
+        <div class="section-label">Technical skills</div>
+        <h2 class="section-heading">My stack</h2>
+        <p class="section-sub">Languages, tools, and traits I bring to every project.</p>
 
-        <div class="use-case-cards">
-          <div class="use-case-card">
-            <div class="uc-icon">🏥</div>
-            <h3 class="uc-title">Health &amp; Clinical</h3>
-            <p class="uc-desc">Referral summaries, prior auth drafts, care plan updates — drafted from EMR data, approved by clinical staff before they reach a patient or payer.</p>
-            <a href="#demo" class="uc-link">See clinical workflow →</a>
+        <div class="skills-grid">
+          <!-- Languages -->
+          <div class="skill-category">
+            <div class="skill-cat-label">Languages</div>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">C++</span>
+              <span class="skill-tag">MySQL</span>
+            </div>
           </div>
-          <div class="use-case-card">
-            <div class="uc-icon">👥</div>
-            <h3 class="uc-title">HR &amp; People Ops</h3>
-            <p class="uc-desc">Policy Q&amp;A, offer letter drafts, onboarding sequences — grounded in your handbook, reviewed by HR before they hit any inbox.</p>
-            <a href="#demo" class="uc-link">See HR workflow →</a>
+
+          <!-- Tools & Platforms -->
+          <div class="skill-category">
+            <div class="skill-cat-label">Tools &amp; Platforms</div>
+            <div class="skill-tags">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">Vercel</span>
+              <span class="skill-tag">Linux</span>
+              <span class="skill-tag">Claude Code</span>
+            </div>
           </div>
-          <div class="use-case-card">
-            <div class="uc-icon">🔒</div>
-            <h3 class="uc-title">Security &amp; IT</h3>
-            <p class="uc-desc">Access reviews, permission change recommendations, incident summaries — informed by your Okta and Datadog data, approved before any system is touched.</p>
-            <a href="#demo" class="uc-link">See security workflow →</a>
+
+          <!-- Domain / Other -->
+          <div class="skill-category">
+            <div class="skill-cat-label">Domain &amp; Traits</div>
+            <div class="skill-tags">
+              <span class="skill-tag skill-tag-soft">DSA</span>
+              <span class="skill-tag skill-tag-soft">Problem Solving</span>
+              <span class="skill-tag skill-tag-soft">Adaptable</span>
+              <span class="skill-tag skill-tag-soft">Disciplined</span>
+              <span class="skill-tag skill-tag-soft">Perseverance</span>
+              <span class="skill-tag skill-tag-soft">Hard Working</span>
+            </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <!-- Customer quotes -->
-        <div class="customer-quotes">
-          <div class="quote-card">
-            <p class="quote-text">"We replaced 60% of our manual referral prep work. The agent drafts, our coordinators spend 90 seconds reviewing — not 20 minutes writing."</p>
-            <div class="quote-attr">
-              <div class="quote-avatar">SC</div>
-              <div>
-                <div class="quote-name">Dr. Sarah Chen</div>
-                <div class="quote-role">Medical Director, Meridian Health Group</div>
+    <!-- ==================== SECTION 4: OPEN SOURCE ==================== -->
+    <section class="section opensource-section" id="opensource">
+      <div class="container">
+        <div class="section-label">Open source</div>
+        <h2 class="section-heading">S&amp;AI AWK — Contributions</h2>
+        <p class="section-sub">I contributed to the <a href="https://github.com/S-AI-Projects/awk" target="_blank" rel="noopener" class="inline-link">S-AI-Projects/awk</a> repository, improving exercise documentation, adding validation &amp; regression checks, and benchmarking reference solutions. The work spans AWK-specific correctness edge cases, test infrastructure, and learner-facing explanations across 10 pull requests.</p>
+
+        <!-- Contribution summary card -->
+        <div class="oss-summary-card">
+          <div class="oss-summary-left">
+            <div class="oss-repo-pill">
+              <span class="oss-repo-icon">⌥</span>
+              <span>S-AI-Projects / awk</span>
+            </div>
+            <div class="oss-summary-tags">
+              <span class="oss-tag">AWK</span>
+              <span class="oss-tag">Test Validation</span>
+              <span class="oss-tag">Regression Checks</span>
+              <span class="oss-tag">Benchmarking</span>
+              <span class="oss-tag">Technical Docs</span>
+            </div>
+            <p class="oss-summary-desc">
+              Improved exercise correctness, maintainability, and learner-facing explanations across 10 pull requests — covering canonical edge cases, regression checks, benchmark analysis, and clear AWK-specific documentation.
+            </p>
+          </div>
+          <div class="oss-summary-right">
+            <div class="oss-stat"><strong>10</strong><span>Pull requests</span></div>
+            <div class="oss-stat"><strong>AWK</strong><span>Primary language</span></div>
+            <div class="oss-stat"><strong>Exercism-style</strong><span>Exercise repo</span></div>
+          </div>
+        </div>
+        
+        <!-- Expandable PR list -->
+        <details class="pr-accordion" open>
+          <summary class="pr-accordion-trigger">
+            <span>View all 10 pull requests</span>
+            <span class="pr-accordion-icon">↓</span>
+          </summary>
+          <div class="pr-list">
+            
+            <a href="https://github.com/S-AI-Projects/awk/pull/109" target="_blank" rel="noopener" class="pr-item">
+              <div class="pr-meta">
+                <span class="pr-num">#109</span>
+                <span class="pr-badge">Docs + Validation</span>
+              </div>
+              <div class="pr-info">
+                <div class="pr-title">Variable-length quantity — canonical cases &amp; validation</div>
+                <div class="pr-desc">Documented canonical variable-length quantity cases and added validation to ensure exercises behave as specified.</div>
+              </div>
+              <span class="pr-arrow">↗</span>
+            </a>
+            
+            <a href="https://github.com/S-AI-Projects/awk/pull/118" target="_blank" rel="noopener" class="pr-item">
+              <div class="pr-meta">
+                <span class="pr-num">#118</span>
+                <span class="pr-badge">Test Mapping</span>
+              </div>
+              <div class="pr-info">
+                <div class="pr-title">Simple-cipher — test-to-source mapping &amp; consistency validation</div>
+                <div class="pr-desc">Mapped simple-cipher test cases to their canonical source specifications and validated consistency between tests and expected outputs.</div>
+              </div>
+              <span class="pr-arrow">↗</span>
+            </a>
+            
+            <a href="https://github.com/S-AI-Projects/awk/pull/110" target="_blank" rel="noopener" class="pr-item">
+              <div class="pr-meta">
+                <span class="pr-num">#110</span>
+                <span class="pr-badge">Regression</span>
+              </div>
+              <div class="pr-info">
+                <div class="pr-title">House — verse numbering &amp; off-by-one regression check</div>
+                <div class="pr-desc">Clarified house verse numbering rules and added an off-by-one regression check to guard against silent ordering bugs.</div>
+              </div>
+              <span class="pr-arrow">↗</span>
+            </a>
+
+            <a href="https://github.com/S-AI-Projects/awk/pull/111" target="_blank" rel="noopener" class="pr-item">
+              <div class="pr-meta">
+                <span class="pr-num">#111</span>
+                <span class="pr-badge">Naming + Invariant</span>
+              </div>
+              <div class="pr-info">
+                <div class="pr-title">Saddle-points — reference naming &amp; invariant documentation</div>
+                <div class="pr-desc">Improved reference solution naming for clarity and documented the saddle-points mathematical invariant to aid understanding.</div>
+              </div>
+              <span class="pr-arrow">↗</span>
+            </a>
+
+            <a href="https://github.com/S-AI-Projects/awk/pull/112" target="_blank" rel="noopener" class="pr-item">
+              <div class="pr-meta">
+                <span class="pr-num">#112</span>
+                <span class="pr-badge">Benchmark</span>
+              </div>
+              <div class="pr-info">
+                <div class="pr-title">Run-length encoder — complexity docs &amp; correctness-checked benchmarks</div>
+                <div class="pr-desc">Documented the encoder's time and space complexity and added benchmarks with correctness verification to validate performance claims.</div>
+              </div>
+              <span class="pr-arrow">↗</span>
+            </a>
+
+            <a href="https://github.com/S-AI-Projects/awk/pull/113" target="_blank" rel="noopener" class="pr-item">
+              <div class="pr-meta">
+                <span class="pr-num">#113</span>
+                <span class="pr-badge">Comparison + Validation</span>
+              </div>
+              <div class="pr-info">
+                <div class="pr-title">Atbash cipher — two implementation comparison &amp; validation</div>
+                <div class="pr-desc">Compared and cross-validated two Atbash cipher implementations to ensure output equivalence and document trade-offs.</div>
+              </div>
+              <span class="pr-arrow">↗</span>
+            </a>
+
+            <a href="https://github.com/S-AI-Projects/awk/pull/114" target="_blank" rel="noopener" class="pr-item">
+              <div class="pr-meta">
+                <span class="pr-num">#114</span>
+                <span class="pr-badge">AWK Internals</span>
+              </div>
+              <div class="pr-info">
+                <div class="pr-title">Darts — AWK numeric coercion &amp; boundary behavior</div>
+                <div class="pr-desc">Explained AWK's numeric coercion rules in context and documented exact boundary behavior for the darts scoring exercise.</div>
+              </div>
+              <span class="pr-arrow">↗</span>
+            </a>
+
+            <a href="https://github.com/S-AI-Projects/awk/pull/115" target="_blank" rel="noopener" class="pr-item">
+              <div class="pr-meta">
+                <span class="pr-num">#115</span>
+                <span class="pr-badge">Config + Paths</span>
+              </div>
+              <div class="pr-info">
+                <div class="pr-title">Rectangles — exercise configuration &amp; file path validation</div>
+                <div class="pr-desc">Documented exercise configuration structure and added file-path validation to catch misconfigured test setups early.</div>
+              </div>
+              <span class="pr-arrow">↗</span>
+            </a>
+
+            <a href="https://github.com/S-AI-Projects/awk/pull/116" target="_blank" rel="noopener" class="pr-item">
+              <div class="pr-meta">
+                <span class="pr-num">#116</span>
+                <span class="pr-badge">Isolation + Safety</span>
+              </div>
+              <div class="pr-info">
+                <div class="pr-title">Hello-world — isolated validation protecting learner files</div>
+                <div class="pr-desc">Added an isolated hello-world exercise validation that runs checks without touching or overwriting learner-submitted files.</div>
+              </div>
+              <span class="pr-arrow">↗</span>
+            </a>
+
+            <a href="https://github.com/S-AI-Projects/awk/pull/117" target="_blank" rel="noopener" class="pr-item">
+              <div class="pr-meta">
+                <span class="pr-num">#117</span>
+                <span class="pr-badge">UTC / Date Docs</span>
+              </div>
+              <div class="pr-info">
+                <div class="pr-title">Gigasecond — date-only UTC behavior &amp; expected results</div>
+                <div class="pr-desc">Documented the gigasecond exercise's date-only UTC handling and listed expected results to prevent timezone-related misinterpretations.</div>
+              </div>
+              <span class="pr-arrow">↗</span>
+            </a>
+
+            
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: PROJECTS ==================== -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-label">Projects</div>
+        <h2 class="section-heading">Things I've built</h2>
+        <p class="section-sub">Personal projects that mark milestones in learning — each one built to consolidate a new skill.</p>
+
+        <div class="projects-grid">
+
+          <!-- Project 1: ATM Machine -->
+          <article class="project-card">
+            <div class="project-card-top">
+              <div class="project-icon">🏧</div>
+              <div class="project-links">
+                <a href="https://github.com/HeyAKSOLO/atm-machine.git" target="_blank" rel="noopener" class="project-link-btn" aria-label="Source code">
+                  &lt;/&gt; Code
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">ATM Machine</h3>
+            <p class="project-milestone">Built after learning C++</p>
+            <p class="project-desc">A console-based ATM simulation that lets users create savings or current accounts, log in securely, withdraw, and deposit — built to consolidate object-oriented C++ concepts like classes, encapsulation, and file handling.</p>
+            <div class="project-stack">
+              <span class="stack-tag">C++</span>
+              <span class="stack-tag">OOP</span>
+              <span class="stack-tag">File I/O</span>
+            </div>
+          </article>
+
+          <!-- Project 2: Weather App -->
+          <article class="project-card">
+            <div class="project-card-top">
+              <div class="project-icon">🌤</div>
+              <div class="project-links">
+                <a href="https://weather-app-flzc.vercel.app/" target="_blank" rel="noopener" class="project-link-btn project-link-primary" aria-label="Live demo">↗ Live demo</a>
+                <a href="https://github.com/HeyAKSOLO/weather_app.git" target="_blank" rel="noopener" class="project-link-btn" aria-label="Source code">&lt;/&gt; Code</a>
+              </div>
+            </div>
+            <h3 class="project-title">Weather App</h3>
+            <p class="project-milestone">Built after learning basic web dev</p>
+            <p class="project-desc">A full-stack weather app that shows current weather for any state or city worldwide. Fetches live data from a weather API and displays temperature, conditions, and forecasts in a clean UI.</p>
+            <div class="project-stack">
+              <span class="stack-tag">MongoDB</span>
+              <span class="stack-tag">Express.js</span>
+              <span class="stack-tag">React.js</span>
+              <span class="stack-tag">Node.js</span>
+              <span class="stack-tag">Vercel</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 6: EDUCATION & ACHIEVEMENTS ==================== -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="edu-layout">
+          <!-- Education -->
+          <div class="edu-block">
+            <div class="section-label">Education</div>
+            <h2 class="section-heading">Academic path</h2>
+
+            <div class="edu-card">
+              <div class="edu-card-left">
+                <div class="edu-year">2026–30</div>
+                <div class="edu-year-line"></div>
+              </div>
+              <div class="edu-card-right">
+                <div class="edu-degree">B.Tech — Computer Science (AI &amp; ML)</div>
+                <div class="edu-institution">Newton School of Technology, Pune</div>
+                <div class="edu-status">
+                  <span class="badge-approved">Currently enrolled · 1st year</span>
+                </div>
               </div>
             </div>
           </div>
-          <div class="quote-card">
-            <p class="quote-text">"Every IT team asks 'what if the AI does something wrong?' SnAI's answer is: it can't, because it always waits for a human. That's what got us through procurement."</p>
-            <div class="quote-attr">
-              <div class="quote-avatar">RO</div>
-              <div>
-                <div class="quote-name">Rafael Osei</div>
-                <div class="quote-role">Head of IT Security, Finbridge Capital</div>
+
+          <!-- Achievements -->
+          <div class="achieve-block">
+            <div class="section-label">Achievements</div>
+            <h2 class="section-heading">Milestones</h2>
+
+            <div class="achieve-list">
+              <div class="achieve-item">
+                <div class="achieve-icon">🏆</div>
+                <div class="achieve-text">
+                  <div class="achieve-title">Hacktoberfest 2026 Participant</div>
+                  <div class="achieve-sub">Contributed to open source during Hacktoberfest — 10 pull requests on the S-AI-Projects/awk repository.</div>
+                </div>
+              </div>
+              <div class="achieve-item">
+                <div class="achieve-icon">🏃</div>
+                <div class="achieve-text">
+                  <div class="achieve-title">5 km College Run</div>
+                  <div class="achieve-sub">Completed a 5 km run organised by Newton School of Technology.</div>
+                </div>
+              </div>
+              <div class="achieve-item">
+                <div class="achieve-icon">💻</div>
+                <div class="achieve-text">
+                  <div class="achieve-title">100-Day LeetCode Streak</div>
+                  <div class="achieve-sub">Maintained a 100-day coding badge on LeetCode with 200+ problems solved across C++, Python, and JavaScript.</div>
+                </div>
               </div>
             </div>
           </div>
@@ -417,385 +469,59 @@
       </div>
     </section>
 
-    <!-- ==================== SECTION 5: ONBOARDING FLOW ==================== -->
-    <section class="section onboarding-section" id="how-it-works">
+    <!-- ==================== SECTION 7: CONTACT ==================== -->
+    <section class="section contact-section" id="contact">
       <div class="container">
-        <div class="section-label">How it works</div>
-        <h2 class="section-heading">Three steps to your first approved draft</h2>
+        <div class="contact-layout">
+          <div class="contact-copy">
+            <div class="section-label">Contact</div>
+            <h2 class="section-heading">Let's connect</h2>
+            <p>I'm open to internship opportunities, collaborations, open-source projects, and interesting conversations. Reach out via email or find me on the platforms below.</p>
 
-        <div class="onboarding-steps">
-          <div class="onboarding-step">
-            <div class="step-num">01</div>
-            <div class="step-content">
-              <h3 class="step-title">Tell us the task</h3>
-              <p class="step-desc">Describe what your team repeats every day — referral summaries, policy replies, access reviews. We configure the agent's scope and read permissions.</p>
-            </div>
-          </div>
-          <div class="onboarding-connector"></div>
-          <div class="onboarding-step">
-            <div class="step-num">02</div>
-            <div class="step-content">
-              <h3 class="step-title">Connect with read-only scopes</h3>
-              <p class="step-desc">OAuth or API key, read-only. SnAI never requests write access to your tools upfront — it only asks for approval at the moment of action.</p>
-            </div>
-          </div>
-          <div class="onboarding-connector"></div>
-          <div class="onboarding-step">
-            <div class="step-num">03</div>
-            <div class="step-content">
-              <h3 class="step-title">Review and tune first drafts</h3>
-              <p class="step-desc">Your team reviews the first batch. Edit, approve, reject. The agent calibrates to your preferences within 10–15 iterations — usually one working week.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+            <div class="contact-links">
+              <a href="mailto:aakshansh28@gmail.com" class="contact-link-card">
+                <span class="contact-link-icon">✉</span>
+                <div>
+                  <div class="contact-link-label">Email</div>
+                  <div class="contact-link-val">aakshansh28@gmail.com</div>
+                </div>
+              </a>
 
-    <!-- ==================== SECTION 6A: TASK WALKTHROUGH ==================== -->
-    <section class="section walkthrough-section" id="walkthrough">
-      <div class="container">
-        <div class="section-label">End-to-end flow</div>
-        <h2 class="section-heading">From intake to audit log in one loop</h2>
+              <a href="https://github.com/HeyAKSOLO" target="_blank" rel="noopener" class="contact-link-card">
+                <span class="contact-link-icon">⌥</span>
+                <div>
+                  <div class="contact-link-label">GitHub</div>
+                  <div class="contact-link-val">HeyAKSOLO</div>
+                </div>
+              </a>
 
-        <div class="walkthrough-layout">
-          <div class="walkthrough-steps">
-            <div class="walk-step active-step">
-              <div class="walk-num">1</div>
-              <div class="walk-info">
-                <div class="walk-title">Intake &amp; Read</div>
-                <div class="walk-detail">Agent reads from connected sources — EMR, Slack, Jira, Sheets. No data leaves your systems. Read-only at all times.</div>
-              </div>
-            </div>
-            <div class="walk-connector"></div>
-            <div class="walk-step">
-              <div class="walk-num">2</div>
-              <div class="walk-info">
-                <div class="walk-title">Reason &amp; Draft</div>
-                <div class="walk-detail">Agent reasons over context, cites sources, and produces a structured draft. Confidence score and source links are shown to reviewers.</div>
-              </div>
-            </div>
-            <div class="walk-connector"></div>
-            <div class="walk-step">
-              <div class="walk-num">3</div>
-              <div class="walk-info">
-                <div class="walk-title">Human Approval</div>
-                <div class="walk-detail">Draft appears in the approval queue. Reviewer approves, edits, or rejects. <strong>Nothing executes without this step.</strong></div>
-              </div>
-            </div>
-            <div class="walk-connector"></div>
-            <div class="walk-step">
-              <div class="walk-num">4</div>
-              <div class="walk-info">
-                <div class="walk-title">Execute &amp; Log</div>
-                <div class="walk-detail">Approved action runs. Timestamp, reviewer identity, and diff are written to the immutable audit log automatically.</div>
-              </div>
+              <a href="https://leetcode.com/u/Morph_solo/" target="_blank" rel="noopener" class="contact-link-card">
+                <span class="contact-link-icon">⚡</span>
+                <div>
+                  <div class="contact-link-label">LeetCode</div>
+                  <div class="contact-link-val">Morph_solo</div>
+                </div>
+              </a>
             </div>
           </div>
 
-          <!-- Permissions Matrix -->
-          <div class="permissions-matrix">
-            <div class="matrix-header">Permissions matrix</div>
-            <div class="matrix-table">
-              <div class="matrix-row matrix-head">
-                <div>Action type</div>
-                <div>Status</div>
-              </div>
-              <div class="matrix-row">
-                <div>Read from connected tools</div>
-                <div><span class="perm-allowed">✓ Allowed</span></div>
-              </div>
-              <div class="matrix-row">
-                <div>Generate a draft / summary</div>
-                <div><span class="perm-allowed">✓ Allowed</span></div>
-              </div>
-              <div class="matrix-row">
-                <div>Send email / message</div>
-                <div><span class="perm-needs">⚡ Needs approval</span></div>
-              </div>
-              <div class="matrix-row">
-                <div>Update a record or file</div>
-                <div><span class="perm-needs">⚡ Needs approval</span></div>
-              </div>
-              <div class="matrix-row">
-                <div>Provision / revoke access</div>
-                <div><span class="perm-needs">⚡ Needs approval</span></div>
-              </div>
-              <div class="matrix-row">
-                <div>Delete data</div>
-                <div><span class="perm-never">✕ Never</span></div>
-              </div>
-              <div class="matrix-row">
-                <div>Modify audit log</div>
-                <div><span class="perm-never">✕ Never</span></div>
-              </div>
-              <div class="matrix-row">
-                <div>Self-escalate permissions</div>
-                <div><span class="perm-never">✕ Never</span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Audit Log Timeline -->
-        <div class="audit-log">
-          <div class="audit-log-header">
-            <div class="audit-log-title">
-              <span class="audit-live-dot"></span>
-              Audit log — live stream
-            </div>
-            <div class="audit-filters">
-              <button class="filter-btn filter-active">All</button>
-              <button class="filter-btn">Approved</button>
-              <button class="filter-btn">Rejected</button>
-              <button class="filter-btn">Edited</button>
-            </div>
-            <button class="export-btn">↓ Export CSV</button>
-          </div>
-          <div class="audit-timeline">
-            <div class="audit-entry">
-              <div class="audit-time">14:38:02</div>
-              <div class="audit-action">Referral summary sent — Marcus L. → Cardiology</div>
-              <div class="audit-who">Dr. Chen · <span class="audit-status-approved">Approved</span></div>
-            </div>
-            <div class="audit-entry">
-              <div class="audit-time">14:35:17</div>
-              <div class="audit-action">Policy reply edited + sent — Parental leave → Aisha K.</div>
-              <div class="audit-who">HR Team · <span class="audit-status-edited">Edited</span></div>
-            </div>
-            <div class="audit-entry">
-              <div class="audit-time">14:31:44</div>
-              <div class="audit-action">Access review rejected — Prod DB for James T.</div>
-              <div class="audit-who">Rafael O. · <span class="audit-status-rejected">Rejected</span></div>
-            </div>
-            <div class="audit-entry">
-              <div class="audit-time">14:29:03</div>
-              <div class="audit-action">Prior auth draft approved — Blue Cross submission</div>
-              <div class="audit-who">Billing team · <span class="audit-status-approved">Approved</span></div>
-            </div>
-            <div class="audit-entry">
-              <div class="audit-time">14:22:55</div>
-              <div class="audit-action">Onboarding email sent — New hire Priya S.</div>
-              <div class="audit-who">HR Team · <span class="audit-status-approved">Approved</span></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Results metrics -->
-        <div class="results-metrics">
-          <div class="result-card">
-            <div class="result-num">73%</div>
-            <div class="result-label">Time saved per task</div>
-            <div class="result-sub">vs. fully manual process</div>
-          </div>
-          <div class="result-card">
-            <div class="result-num">99.1%</div>
-            <div class="result-label">Approval rate</div>
-            <div class="result-sub">first-pass drafts approved or approved after edit</div>
-          </div>
-          <div class="result-card">
-            <div class="result-num">100%</div>
-            <div class="result-label">Audit coverage</div>
-            <div class="result-sub">every action logged, timestamped, attributed</div>
-          </div>
-          <div class="result-card">
-            <div class="result-num">0</div>
-            <div class="result-label">Unauthorized actions</div>
-            <div class="result-sub">ever, by design — not by accident</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SECTION 7: INTEGRATION FLOW ==================== -->
-    <section class="section integrations-section" id="integrations">
-      <div class="container">
-        <div class="section-label">Integrations</div>
-        <h2 class="section-heading">Context in. Drafts out. You approve.</h2>
-        <p class="section-sub">SnAI connects to the tools your team already uses — read-only, with no persistent tokens stored on our servers.</p>
-
-        <div class="integration-flow" role="img" aria-label="Integration flow diagram">
-          <!-- Source tools -->
-          <div class="int-col int-sources">
-            <div class="int-col-label">Your tools (read)</div>
-            <div class="tool-pill">📋 Okta</div>
-            <div class="tool-pill">💬 Slack</div>
-            <div class="tool-pill">🎫 Jira</div>
-            <div class="tool-pill">📊 Sheets</div>
-            <div class="tool-pill">📄 Notion</div>
-            <div class="tool-pill">📡 Datadog</div>
-          </div>
-
-          <!-- Arrow in -->
-          <div class="int-arrow-col">
-            <div class="int-arrow-line"></div>
-            <div class="int-arrow-label">Context</div>
-          </div>
-
-          <!-- Agent core -->
-          <div class="int-col int-agent">
-            <div class="agent-core-card">
-              <div class="agent-core-logo">Sn<span>AI</span></div>
-              <div class="agent-core-label">Human-in-the-loop agent</div>
-              <div class="agent-steps-mini">
-                <span>Read</span>
-                <span class="mini-arrow">→</span>
-                <span>Reason</span>
-                <span class="mini-arrow">→</span>
-                <span>Draft</span>
-                <span class="mini-arrow">→</span>
-                <span class="mini-approval">✓ Approve</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Arrow out -->
-          <div class="int-arrow-col">
-            <div class="int-arrow-line"></div>
-            <div class="int-arrow-label">Approved actions</div>
-          </div>
-
-          <!-- Destination tools -->
-          <div class="int-col int-destinations">
-            <div class="int-col-label">Your tools (write, after approval)</div>
-            <div class="tool-pill">✉️ Gmail</div>
-            <div class="tool-pill">💬 Teams</div>
-            <div class="tool-pill">☁️ Salesforce</div>
-            <div class="tool-pill">📋 Okta</div>
-            <div class="tool-pill">🎫 Jira</div>
-            <div class="tool-pill">📄 Notion</div>
-          </div>
-        </div>
-
-        <div class="replay-row">
-          <button class="replay-btn" onclick="this.closest('.integrations-section').querySelectorAll('.int-arrow-line').forEach(el => { el.style.animation = 'none'; setTimeout(() => el.style.animation = '', 10); })">
-            <span class="replay-icon">⟳</span> Replay flow
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SECTION 8: DEMO FORM ==================== -->
-    <section class="section demo-form-section" id="demo">
-      <div class="container">
-        <div class="demo-form-layout">
-          <div class="demo-form-copy">
-            <div class="section-label">Get started</div>
-            <h2 class="section-heading">Request a pilot</h2>
-            <p>We run hands-on pilots with 5–20 person teams. You'll see real drafts from real data in 48 hours. No lock-in, no setup fees.</p>
-            <div class="form-trust-badges">
-              <span class="trust-badge">🔒 SOC 2 Type II</span>
-              <span class="trust-badge">📋 HIPAA Ready</span>
-              <span class="trust-badge">🇪🇺 GDPR Compliant</span>
-              <span class="trust-badge">📜 BAA Available</span>
-            </div>
-          </div>
-          <form class="demo-form" novalidate>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="f-name">Full name</label>
-                <input type="text" id="f-name" name="name" placeholder="Dr. Sarah Chen" required>
-              </div>
-              <div class="form-group">
-                <label for="f-email">Work email</label>
-                <input type="email" id="f-email" name="email" placeholder="sarah@meridianhealth.com" required>
-              </div>
-            </div>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="f-company">Company</label>
-                <input type="text" id="f-company" name="company" placeholder="Meridian Health Group" required>
-              </div>
-              <div class="form-group">
-                <label for="f-team">Team size</label>
-                <select id="f-team" name="team-size">
-                  <option value="">Select…</option>
-                  <option>1–5 people</option>
-                  <option>5–20 people</option>
-                  <option>20–100 people</option>
-                  <option>100+ people</option>
-                </select>
-              </div>
+          <!-- Quick message form -->
+          <form class="demo-form contact-form" novalidate>
+            <div class="form-group">
+              <label for="c-name">Your name</label>
+              <input type="text" id="c-name" name="name" placeholder="Jane Smith" required>
             </div>
             <div class="form-group">
-              <label for="f-use">What would you like the agent to draft?</label>
-              <textarea id="f-use" name="use-case" rows="3" placeholder="e.g. Referral summaries from our EMR data for cardiology…"></textarea>
+              <label for="c-email">Your email</label>
+              <input type="email" id="c-email" name="email" placeholder="jane@company.com" required>
             </div>
-            <button type="submit" class="btn btn-primary btn-full">Request pilot access →</button>
-            <div class="form-footnote">Usually respond within 1 business day. No spam, ever.</div>
+            <div class="form-group">
+              <label for="c-msg">Message</label>
+              <textarea id="c-msg" name="message" rows="4" placeholder="Hi Akshansh, I'd like to…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send message →</button>
+            <div class="form-footnote">I'll reply within 24–48 hours.</div>
           </form>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SECTION 9: SECURITY ==================== -->
-    <section class="section security-section" id="security">
-      <div class="container">
-        <div class="security-layout">
-          <div>
-            <div class="section-label">Trust &amp; security</div>
-            <h2 class="section-heading">Built for regulated industries</h2>
-            <p>We know your data is sensitive. SnAI is designed from the ground up to operate in environments where a single error has real consequences.</p>
-          </div>
-          <div class="security-cards">
-            <div class="security-card">
-              <div class="sec-icon">🔐</div>
-              <h4>SOC 2 Type II certified</h4>
-              <p>Annual third-party audit. Full report available under NDA.</p>
-            </div>
-            <div class="security-card">
-              <div class="sec-icon">🏥</div>
-              <h4>HIPAA-ready</h4>
-              <p>BAA available for clinical and health plan customers on all plans.</p>
-            </div>
-            <div class="security-card">
-              <div class="sec-icon">🔑</div>
-              <h4>Read-only by default</h4>
-              <p>Write permissions are requested per-action, per-approval. Never stored broadly.</p>
-            </div>
-            <div class="security-card">
-              <div class="sec-icon">📜</div>
-              <h4>Immutable audit log</h4>
-              <p>Every action, every reviewer, every edit — append-only, cryptographically signed.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SECTION 10: FAQ ==================== -->
-    <section class="section faq-section" id="faq">
-      <div class="container">
-        <div class="faq-layout">
-          <div>
-            <div class="section-label">FAQ</div>
-            <h2 class="section-heading">Common questions</h2>
-          </div>
-          <div class="faq-list">
-            <details class="faq-item">
-              <summary class="faq-question">Can the agent act without a human approving?</summary>
-              <div class="faq-answer">No. This is the core design constraint — not a feature toggle. Every action that modifies any external system requires explicit human approval before it executes. If a reviewer is unavailable, the action waits in queue.</div>
-            </details>
-            <details class="faq-item">
-              <summary class="faq-question">What tools does SnAI connect to?</summary>
-              <div class="faq-answer">We currently support Okta, Slack, Jira, Google Sheets, Notion, Datadog, Gmail, Microsoft Teams, Salesforce, and most major EMR systems via FHIR. API-based custom integrations are available on the Enterprise plan.</div>
-            </details>
-            <details class="faq-item">
-              <summary class="faq-question">Does SnAI store our data?</summary>
-              <div class="faq-answer">SnAI does not store source data beyond the duration of a single task run. Drafts are stored for 30 days (configurable). The audit log is retained for 7 years to meet compliance requirements, and is exportable at any time.</div>
-            </details>
-            <details class="faq-item">
-              <summary class="faq-question">How long does onboarding take?</summary>
-              <div class="faq-answer">Most teams are live within 48 hours. The first week is a tuning period — your team reviews drafts and provides feedback. By the end of week two, most teams see 70%+ draft acceptance on first review.</div>
-            </details>
-            <details class="faq-item">
-              <summary class="faq-question">What's the pricing model?</summary>
-              <div class="faq-answer">We price per active reviewer seat per month. No per-action fees. Pilot programs are fixed-fee for 30 days. Contact us for Enterprise or health system pricing with volume discounts.</div>
-            </details>
-            <details class="faq-item">
-              <summary class="faq-question">Is SnAI suitable for small teams?</summary>
-              <div class="faq-answer">Yes — our smallest customers have 3-person teams. The platform scales from a single workflow with one reviewer up to complex multi-team configurations with role-based approval routing.</div>
-            </details>
-          </div>
         </div>
       </div>
     </section>
@@ -807,70 +533,70 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
-          <div class="footer-logo">Sn<span>AI</span></div>
-          <p class="footer-tagline">The AI that drafts.<br>Humans that approve.</p>
-          <div class="footer-newsletter">
-            <input type="email" placeholder="your@email.com" aria-label="Email for newsletter">
-            <button type="submit">Subscribe</button>
-          </div>
+          <div class="footer-logo">Akshansh <span>Bhandari</span></div>
+          <p class="footer-tagline">CS (AI/ML) Student · Newton School of Technology<br>Pune, India · Open to work</p>
         </div>
         <div class="footer-links">
           <div class="footer-col">
-            <div class="footer-col-title">Product</div>
-            <a href="#product-demo">Demo</a>
-            <a href="#how-it-works">How it works</a>
-            <a href="#integrations">Integrations</a>
-            <a href="#security">Security</a>
-            <a href="#">Changelog</a>
+            <div class="footer-col-title">Navigate</div>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#opensource">Open Source</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
           </div>
           <div class="footer-col">
-            <div class="footer-col-title">Use cases</div>
-            <a href="#use-cases">Health &amp; Clinical</a>
-            <a href="#use-cases">HR &amp; People Ops</a>
-            <a href="#use-cases">Security &amp; IT</a>
-            <a href="#">Legal &amp; Compliance</a>
+            <div class="footer-col-title">Work</div>
+            <a href="https://github.com/HeyAKSOLO/atm-machine.git" target="_blank" rel="noopener">ATM Machine (C++)</a>
+            <a href="https://weather-app-flzc.vercel.app/" target="_blank" rel="noopener">Weather App (MERN)</a>
+            <a href="https://github.com/S-AI-Projects/awk" target="_blank" rel="noopener">AWK Open Source</a>
           </div>
           <div class="footer-col">
-            <div class="footer-col-title">Company</div>
-            <a href="#">About</a>
-            <a href="#">Blog</a>
-            <a href="#">Careers</a>
-            <a href="#">Press</a>
-            <a href="#demo">Contact</a>
-          </div>
-          <div class="footer-col">
-            <div class="footer-col-title">Legal</div>
-            <a href="#">Privacy policy</a>
-            <a href="#">Terms of service</a>
-            <a href="#">BAA template</a>
-            <a href="#">SOC 2 report</a>
+            <div class="footer-col-title">Connect</div>
+            <a href="mailto:aakshansh28@gmail.com">Email</a>
+            <a href="https://github.com/HeyAKSOLO" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://leetcode.com/u/Morph_solo/" target="_blank" rel="noopener">LeetCode</a>
           </div>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 SnAI Technologies, Inc.</span>
+        <span>© 2026 Akshansh Bhandari</span>
         <div class="footer-section-index">
-          <a href="#hero">↑ Hero</a>
-          <a href="#product-demo">Demo</a>
-          <a href="#why">Why</a>
-          <a href="#use-cases">Cases</a>
-          <a href="#walkthrough">Flow</a>
-          <a href="#integrations">Integrations</a>
+          <a href="#hero">↑ Top</a>
+          <a href="#skills">Skills</a>
+          <a href="#opensource">OSS</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
         </div>
       </div>
     </div>
   </footer>
 
   <script>
-    // Form validation
-    const form = document.querySelector('.demo-form');
-    if (form) {
-      form.addEventListener('submit', function(e) {
+    // ── Dark mode toggle ──────────────────────────────────────────────────────
+    const html = document.documentElement;
+    const themeBtn = document.getElementById('theme-toggle');
+
+    // Restore saved preference
+    const savedTheme = localStorage.getItem('portfolio-theme') || 'light';
+    html.setAttribute('data-theme', savedTheme);
+
+    themeBtn.addEventListener('click', () => {
+      const current = html.getAttribute('data-theme');
+      const next = current === 'light' ? 'dark' : 'light';
+      html.setAttribute('data-theme', next);
+      localStorage.setItem('portfolio-theme', next);
+    });
+
+    // ── Contact form validation ───────────────────────────────────────────────
+    const contactForm = document.querySelector('.contact-form');
+    if (contactForm) {
+      contactForm.addEventListener('submit', function(e) {
         e.preventDefault();
-        const btn = form.querySelector('button[type="submit"]');
-        const requiredFields = form.querySelectorAll('[required]');
+        const btn = contactForm.querySelector('button[type="submit"]');
+        const required = contactForm.querySelectorAll('[required]');
         let valid = true;
-        requiredFields.forEach(field => {
+        required.forEach(field => {
           if (!field.value.trim()) {
             field.classList.add('invalid');
             valid = false;
@@ -879,46 +605,42 @@
           }
         });
         if (valid) {
-          btn.textContent = '✓ Request received — we\'ll be in touch!';
+          btn.textContent = '✓ Message sent — I\'ll reply soon!';
           btn.classList.add('success');
           btn.disabled = true;
         }
       });
-      form.querySelectorAll('input, textarea').forEach(el => {
+      contactForm.querySelectorAll('input, textarea').forEach(el => {
         el.addEventListener('input', () => el.classList.remove('invalid'));
       });
     }
 
-    // Audit log filter buttons
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    filterBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('filter-active'));
-        btn.classList.add('filter-active');
-      });
-    });
-
-    // Smooth scroll for nav anchor links
+    // ── Smooth scroll ─────────────────────────────────────────────────────────
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       anchor.addEventListener('click', function(e) {
         const target = document.querySelector(this.getAttribute('href'));
         if (target) {
           e.preventDefault();
           target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          // close mobile nav
           const toggle = document.getElementById('mobile-nav-toggle');
           if (toggle) toggle.checked = false;
         }
       });
     });
 
-    // Walk-step click to highlight
-    document.querySelectorAll('.walk-step').forEach(step => {
-      step.addEventListener('click', () => {
-        document.querySelectorAll('.walk-step').forEach(s => s.classList.remove('active-step'));
-        step.classList.add('active-step');
+    // ── Active nav highlight on scroll ───────────────────────────────────────
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => {
+            link.classList.toggle('nav-active', link.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
       });
-    });
+    }, { rootMargin: '-50% 0px -50% 0px' });
+    sections.forEach(s => observer.observe(s));
   </script>
 
 </body>
