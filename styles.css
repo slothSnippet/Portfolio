@@ -1266,45 +1266,6 @@ details[open] .pr-accordion-icon {
   color: var(--ink);
 }
 
-.contact-note {
-  padding: 2rem;
-  background: var(--surface-card);
-  border: 1px solid var(--border-mid);
-  border-radius: var(--radius);
-}
-.contact-note h3 {
-  margin: 0.65rem 0 0.5rem;
-  color: var(--ink);
-  font-family: var(--font-display);
-  font-size: 1.55rem;
-  font-weight: 500;
-}
-.contact-note p {
-  margin: 0 0 1.5rem;
-  color: var(--ink-soft);
-  font-size: 0.9rem;
-  line-height: 1.65;
-}
-.contact-note-links {
-  display: flex;
-  flex-direction: column;
-  border-top: 1px solid var(--border);
-}
-.contact-note-links a {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.9rem 0;
-  color: var(--ink);
-  border-bottom: 1px solid var(--border);
-  font-size: 0.86rem;
-  text-decoration: none;
-  transition: color var(--transition);
-}
-.contact-note-links a span { color: var(--ink-muted); }
-.contact-note-links a:hover,
-.contact-note-links a:hover span { color: var(--accent); }
-
 /* Contact form */
 .demo-form {
   background: var(--surface-card);
@@ -1312,6 +1273,19 @@ details[open] .pr-accordion-icon {
   border-radius: var(--radius);
   padding: 2rem;
   transition: background var(--transition), border-color var(--transition);
+}
+.contact-form-heading {
+  margin: 0.65rem 0 0.4rem;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 500;
+}
+.contact-form-copy {
+  margin: 0 0 1.5rem;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  line-height: 1.6;
 }
 
 .form-row {
@@ -1333,6 +1307,8 @@ details[open] .pr-accordion-icon {
   font-weight: 500;
   color: var(--ink-mid);
 }
+.form-group label span[aria-hidden="true"] { color: var(--accent); }
+.optional-label { color: var(--ink-muted); font-size: 0.78rem; font-weight: 400; }
 
 .form-group input,
 .form-group select,
@@ -1350,6 +1326,8 @@ details[open] .pr-accordion-icon {
 }
 .form-group input::placeholder,
 .form-group textarea::placeholder { color: var(--ink-muted); }
+.form-group input:hover,
+.form-group textarea:hover { border-color: var(--border-strong); }
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
@@ -1371,6 +1349,28 @@ details[open] .pr-accordion-icon {
   font-size: 0.78rem;
   color: var(--ink-muted);
   margin-top: 0.75rem;
+}
+.form-group input:disabled,
+.form-group textarea:disabled { opacity: 0.7; cursor: wait; }
+.contact-submit:disabled,
+.contact-submit:disabled:hover { opacity: 0.72; cursor: wait; transform: none; box-shadow: none; }
+.form-status {
+  margin: 1rem 0 0;
+  padding: 0.8rem 0.9rem;
+  border-radius: 7px;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+.form-status:empty { display: none; }
+.form-status.is-success {
+  color: var(--approved-txt);
+  background: var(--approved-bg);
+  border: 1px solid var(--approved-border);
+}
+.form-status.is-error {
+  color: var(--needs-txt);
+  background: var(--needs-bg);
+  border: 1px solid var(--needs-border);
 }
 
 /* ==========================================================================
@@ -1501,6 +1501,7 @@ details[open] .pr-accordion-icon {
   }
 
   .projects-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; gap: 0; }
 
   .achieve-item { flex-wrap: wrap; }
   .achieve-proof { width: 100%; flex-basis: 100%; max-width: 18rem; margin-left: 2.375rem; }

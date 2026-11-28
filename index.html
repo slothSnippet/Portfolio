@@ -584,17 +584,9 @@
           <div class="contact-copy">
             <div class="section-label">Contact</div>
             <h2 class="section-heading">Let's connect</h2>
-            <p>I'm open to SWE internship opportunities, open-source collaborations, and project conversations. Reach out via email or find me on the platforms below.</p>
+            <p>I'm open to SWE internship opportunities, open-source collaborations, and project conversations. Send me a message using the form or connect through one of my profiles.</p>
 
             <div class="contact-links">
-
-              <a href="mailto:aakshansh28@gmail.com" class="contact-link-card">
-                <span class="contact-link-icon">✉</span>
-                <div>
-                  <div class="contact-link-label">Email</div>
-                  <div class="contact-link-val">Send me an email</div>
-                </div>
-              </a>
 
               <!-- LinkedIn — required by rubric -->
               <a href="https://www.linkedin.com/in/akshansh-bhandari-52865a403/" target="_blank" rel="noopener" class="contact-link-card">
@@ -625,16 +617,31 @@
             </div>
           </div>
 
-          <aside class="contact-note">
-            <div class="section-label">Find me online</div>
-            <h3>More ways to connect</h3>
-            <p>See what I’m building, follow my problem-solving progress, or reach out directly through any of these profiles.</p>
-            <div class="contact-note-links">
-              <a href="https://github.com/HeyAKSOLO" target="_blank" rel="noopener">Explore my code <span>↗</span></a>
-              <a href="https://www.linkedin.com/in/akshansh-bhandari-52865a403/" target="_blank" rel="noopener">Connect on LinkedIn <span>↗</span></a>
-              <a href="https://leetcode.com/u/Morph_solo/" target="_blank" rel="noopener">View my LeetCode profile <span>↗</span></a>
+          <form class="demo-form contact-form" id="contact-form" action="https://formspree.io/f/mwlojqzw" method="POST">
+            <div class="section-label">Contact me</div>
+            <h3 class="contact-form-heading">Send me a message</h3>
+            <p class="contact-form-copy">Share a few details and I’ll get back to you as soon as I can.</p>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="contact-name" name="name" autocomplete="name" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="contact-email" name="email" autocomplete="email" placeholder="you@example.com" required>
+              </div>
             </div>
-          </aside>
+            <div class="form-group">
+              <label for="contact-subject">Subject <span class="optional-label">(optional)</span></label>
+              <input type="text" id="contact-subject" name="subject" placeholder="What would you like to discuss?">
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full contact-submit">Send Message</button>
+            <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+          </form>
         </div>
       </div>
     </section>
@@ -724,6 +731,63 @@
       });
     }, { rootMargin: '-50% 0px -50% 0px' });
     sections.forEach(s => observer.observe(s));
+
+    // ── Formspree contact form ────────────────────────────────────────────────
+    const contactForm = document.getElementById('contact-form');
+    const contactStatus = document.getElementById('contact-status');
+    if (contactForm && contactStatus) {
+      contactForm.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        if (contactForm.dataset.submitting === 'true') return;
+
+        const submitButton = contactForm.querySelector('[type="submit"]');
+        const controls = contactForm.querySelectorAll('input, textarea, button[type="submit"]');
+        // Disabled fields are omitted from form data, so capture the payload first.
+        const payload = new FormData(contactForm);
+        contactForm.dataset.submitting = 'true';
+        contactForm.setAttribute('aria-busy', 'true');
+        contactStatus.textContent = '';
+        contactStatus.classList.remove('is-error', 'is-success');
+        controls.forEach((control) => { control.disabled = true; });
+        submitButton.textContent = 'Sending…';
+
+        try {
+          const response = await fetch(contactForm.action, {
+            method: contactForm.method,
+            body: payload,
+            headers: { Accept: 'application/json' }
+          });
+          const result = await response.json().catch(() => null);
+
+          if (!response.ok) {
+            const formspreeMessage = result?.errors?.map((error) => error.message).filter(Boolean).join(' ')
+              || result?.error
+              || result?.message;
+            throw new Error(formspreeMessage || 'The message could not be sent. Please check your details and try again.');
+          }
+
+          contactForm.reset();
+          contactStatus.textContent = 'Thanks for reaching out! Your message has been sent.';
+          contactStatus.classList.add('is-success');
+        } catch (error) {
+          contactStatus.textContent = error instanceof TypeError
+            ? 'We couldn’t connect to the form service. Please check your connection and try again.'
+            : (error.message || 'Something went wrong. Please try again.');
+          contactStatus.classList.add('is-error');
+          contactStatus.setAttribute('role', 'alert');
+          contactStatus.setAttribute('aria-live', 'assertive');
+        } finally {
+          contactForm.dataset.submitting = 'false';
+          contactForm.removeAttribute('aria-busy');
+          controls.forEach((control) => { control.disabled = false; });
+          submitButton.textContent = 'Send Message';
+          if (!contactStatus.classList.contains('is-error')) {
+            contactStatus.setAttribute('role', 'status');
+            contactStatus.setAttribute('aria-live', 'polite');
+          }
+        }
+      });
+    }
   </script>
 
 </body>
